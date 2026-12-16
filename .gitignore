@@ -1,0 +1,33 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Object files and cached files
+*.o
+*.a
+*.bak
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.bak
+*.log
+.DS_Store
+
+# Orbiton include.txt file
+include.txt
+
+# Emacs
+\#*#
+
+# Build directories
+/build
+
+# Executables that may be built in this directory
+icode2json
+json2icode
