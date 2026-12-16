@@ -29,5 +29,5 @@ include.txt
 /build
 
 # Executables that may be built in this directory
-icode2json
-json2icode
+/icode2json
+/json2icode
