@@ -1,0 +1,3 @@
+whole-disk	Use the whole disk
+whole-disk-with-swap	Use the whole disk, with swap space
+free-space	Install into free space next to other systems

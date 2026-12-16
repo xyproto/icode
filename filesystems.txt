@@ -1,0 +1,12 @@
+xfs	XFS
+ext4	ext4
+btrfs	Btrfs
+zfs	ZFS
+ufs	UFS
+bcachefs	bcachefs
+f2fs	F2FS
+jfs	JFS
+bfs	Be File System
+ntfs	NTFS
+refs	ReFS
+apfs	APFS

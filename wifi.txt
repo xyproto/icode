@@ -1,0 +1,3 @@
+open	Open network, no password
+wpa2	WPA2 Personal
+wpa3	WPA3 Personal

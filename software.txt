@@ -1,0 +1,42 @@
+web-browser	Web browser
+email	Email
+office	Office suite: documents, spreadsheets and presentations
+pdf-reader	PDF reader
+ebook-reader	E-book reader
+text-editor	Text editor
+development	Development tools: compilers, debuggers and version control
+image-editor	Image editor
+vector-drawing	Vector graphics drawing
+painting	Digital painting
+photos	Photo management and editing
+3d-modelling	3D modelling and animation
+cad	CAD and technical drawing
+audio-editor	Audio editor
+music-player	Music player
+music-production	Music production
+video-player	Video player
+video-editor	Video editor
+screen-recording	Screen recording and streaming
+chat	Chat and video calls
+game-development	Game development
+games	Games
+card-games	Card games
+board-games	Board games: chess, go and more
+puzzle-games	Puzzle games, including falling blocks
+block-games	Block building games
+strategy-games	Strategy games
+arcade-games	Arcade games
+emulators	Emulators for retro games and computers
+windows-programs	Running Windows programs
+virtual-machines	Virtual machines
+containers	Containers
+remote-desktop	Remote desktop
+file-sharing	File sharing
+archives	Archive tools for zip, 7z and rar
+backup	Backup
+password-manager	Password manager
+printing	Printing and scanning
+fonts	Extra fonts
+accessibility	Accessibility: screen reader and magnifier
+education	Education
+science	Science and mathematics

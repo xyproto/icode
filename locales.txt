@@ -1,76 +1,75 @@
-C.UTF-8	No language settings (C.UTF-8)
-en_US.UTF-8	English (United States)
-en_GB.UTF-8	English (United Kingdom)
-en_AU.UTF-8	English (Australia)
-en_CA.UTF-8	English (Canada)
-en_IE.UTF-8	English (Ireland)
-en_IN.UTF-8	English (India)
-en_NZ.UTF-8	English (New Zealand)
-en_ZA.UTF-8	English (South Africa)
-nb_NO.UTF-8	Norwegian Bokmål
-nn_NO.UTF-8	Norwegian Nynorsk
-sv_SE.UTF-8	Swedish
-da_DK.UTF-8	Danish
-fi_FI.UTF-8	Finnish
-is_IS.UTF-8	Icelandic
-de_DE.UTF-8	German (Germany)
-de_AT.UTF-8	German (Austria)
-de_CH.UTF-8	German (Switzerland)
-fr_FR.UTF-8	French (France)
-fr_BE.UTF-8	French (Belgium)
-fr_CA.UTF-8	French (Canada)
-fr_CH.UTF-8	French (Switzerland)
-nl_NL.UTF-8	Dutch (Netherlands)
-nl_BE.UTF-8	Dutch (Belgium)
-es_ES.UTF-8	Spanish (Spain)
-es_MX.UTF-8	Spanish (Mexico)
-es_AR.UTF-8	Spanish (Argentina)
-es_CO.UTF-8	Spanish (Colombia)
-es_CL.UTF-8	Spanish (Chile)
-ca_ES.UTF-8	Catalan
-eu_ES.UTF-8	Basque
-gl_ES.UTF-8	Galician
-pt_PT.UTF-8	Portuguese (Portugal)
-pt_BR.UTF-8	Portuguese (Brazil)
-it_IT.UTF-8	Italian
-pl_PL.UTF-8	Polish
-cs_CZ.UTF-8	Czech
-sk_SK.UTF-8	Slovak
-sl_SI.UTF-8	Slovenian
-hr_HR.UTF-8	Croatian
-sr_RS.UTF-8	Serbian
-bs_BA.UTF-8	Bosnian
-hu_HU.UTF-8	Hungarian
-ro_RO.UTF-8	Romanian
-bg_BG.UTF-8	Bulgarian
-el_GR.UTF-8	Greek
-tr_TR.UTF-8	Turkish
-et_EE.UTF-8	Estonian
-lv_LV.UTF-8	Latvian
-lt_LT.UTF-8	Lithuanian
-uk_UA.UTF-8	Ukrainian
-ru_RU.UTF-8	Russian
-be_BY.UTF-8	Belarusian
-ka_GE.UTF-8	Georgian
-hy_AM.UTF-8	Armenian
-he_IL.UTF-8	Hebrew
-ar_EG.UTF-8	Arabic (Egypt)
-ar_SA.UTF-8	Arabic (Saudi Arabia)
-fa_IR.UTF-8	Persian
-hi_IN.UTF-8	Hindi
-bn_BD.UTF-8	Bengali
-ur_PK.UTF-8	Urdu
-ta_IN.UTF-8	Tamil
-th_TH.UTF-8	Thai
-vi_VN.UTF-8	Vietnamese
-id_ID.UTF-8	Indonesian
-ms_MY.UTF-8	Malay
-fil_PH.UTF-8	Filipino
-zh_CN.UTF-8	Chinese (Simplified)
-zh_TW.UTF-8	Chinese (Traditional)
-zh_HK.UTF-8	Chinese (Hong Kong)
-ja_JP.UTF-8	Japanese
-ko_KR.UTF-8	Korean
-sw_KE.UTF-8	Swahili
-af_ZA.UTF-8	Afrikaans
+en-US	English (United States)
+en-GB	English (United Kingdom)
+en-AU	English (Australia)
+en-CA	English (Canada)
+en-IE	English (Ireland)
+en-IN	English (India)
+en-NZ	English (New Zealand)
+en-ZA	English (South Africa)
+nb-NO	Norwegian Bokmål
+nn-NO	Norwegian Nynorsk
+sv-SE	Swedish
+da-DK	Danish
+fi-FI	Finnish
+is-IS	Icelandic
+de-DE	German (Germany)
+de-AT	German (Austria)
+de-CH	German (Switzerland)
+fr-FR	French (France)
+fr-BE	French (Belgium)
+fr-CA	French (Canada)
+fr-CH	French (Switzerland)
+nl-NL	Dutch (Netherlands)
+nl-BE	Dutch (Belgium)
+es-ES	Spanish (Spain)
+es-MX	Spanish (Mexico)
+es-AR	Spanish (Argentina)
+es-CO	Spanish (Colombia)
+es-CL	Spanish (Chile)
+ca-ES	Catalan
+eu-ES	Basque
+gl-ES	Galician
+pt-PT	Portuguese (Portugal)
+pt-BR	Portuguese (Brazil)
+it-IT	Italian
+pl-PL	Polish
+cs-CZ	Czech
+sk-SK	Slovak
+sl-SI	Slovenian
+hr-HR	Croatian
+sr-RS	Serbian
+bs-BA	Bosnian
+hu-HU	Hungarian
+ro-RO	Romanian
+bg-BG	Bulgarian
+el-GR	Greek
+tr-TR	Turkish
+et-EE	Estonian
+lv-LV	Latvian
+lt-LT	Lithuanian
+uk-UA	Ukrainian
+ru-RU	Russian
+be-BY	Belarusian
+ka-GE	Georgian
+hy-AM	Armenian
+he-IL	Hebrew
+ar-EG	Arabic (Egypt)
+ar-SA	Arabic (Saudi Arabia)
+fa-IR	Persian
+hi-IN	Hindi
+bn-BD	Bengali
+ur-PK	Urdu
+ta-IN	Tamil
+th-TH	Thai
+vi-VN	Vietnamese
+id-ID	Indonesian
+ms-MY	Malay
+fil-PH	Filipino
+zh-CN	Chinese (Simplified)
+zh-TW	Chinese (Traditional)
+zh-HK	Chinese (Hong Kong)
+ja-JP	Japanese
+ko-KR	Korean
+sw-KE	Swahili
+af-ZA	Afrikaans
 eo	Esperanto

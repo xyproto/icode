@@ -96,8 +96,8 @@ pk	Urdu (Pakistan)
 uz	Uzbek
 vn	Vietnamese
 sn	Wolof
-rs latin	Serbian (Latin)
-ch fr	French (Switzerland)
-us intl	English (US, intl., with dead keys)
-us dvorak	English (Dvorak)
-us colemak	English (Colemak)
+rs(latin)	Serbian (Latin)
+ch(fr)	French (Switzerland)
+us(intl)	English (US, intl., with dead keys)
+us(dvorak)	English (Dvorak)
+us(colemak)	English (Colemak)
