@@ -69,7 +69,7 @@ func validWordCount(n int) bool {
 
 func bitsFor(words int) int {
 	n := 0
-	for i := 0; i < words; i++ {
+	for i := range words {
 		n += slots[i%unitWords].bits
 	}
 	return n

@@ -86,7 +86,7 @@ func canonical(s Settings) Settings {
 
 func TestRoundTrip(t *testing.T) {
 	r := rand.New(rand.NewPCG(1, 2))
-	for i := 0; i < 20000; i++ {
+	for range 20000 {
 		s := randomSettings(r)
 		sentences, err := Encode(s)
 		if err != nil {
@@ -105,7 +105,7 @@ func TestRoundTrip(t *testing.T) {
 func TestOneWordChanged(t *testing.T) {
 	r := rand.New(rand.NewPCG(3, 4))
 	accepted, tries := 0, 0
-	for i := 0; i < 3000; i++ {
+	for range 3000 {
 		sentences, err := Encode(randomSettings(r))
 		if err != nil {
 			t.Fatal(err)

@@ -71,7 +71,7 @@ func (r *bitReader) get(n int) (uint64, error) {
 		return 0, errShort
 	}
 	var v uint64
-	for i := 0; i < n; i++ {
+	for range n {
 		v = v<<1 | uint64(r.bits[r.pos])
 		r.pos++
 	}
@@ -107,7 +107,7 @@ func (r *bitReader) str(max int) (string, error) {
 		return "", errors.New("A text in the code is too long.")
 	}
 	b := make([]byte, 0, n)
-	for i := uint64(0); i < n; i++ {
+	for range n {
 		var c byte
 		if bit, err := r.get(1); err != nil {
 			return "", err
