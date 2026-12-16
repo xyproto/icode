@@ -1,0 +1,127 @@
+[
+  {
+    "settings": {
+      "timezone": "Europe/Oslo",
+      "keyboard": "no",
+      "locale": "nb-NO"
+    },
+    "icode": [
+      "Seventeen shiny magenta tiaras paint in the hotel with three clumsy foxes."
+    ]
+  },
+  {
+    "settings": {
+      "timezone": "UTC"
+    },
+    "icode": [
+      "Five sturdy turquoise sombreros hula in the cottage."
+    ]
+  },
+  {
+    "settings": {},
+    "icode": [
+      "Two noisy cyan nightcaps climb in the supermarket."
+    ]
+  },
+  {
+    "settings": {
+      "timezone": "America/New_York",
+      "keyboard": "us",
+      "locale": "en-US",
+      "software": [
+        "web-browser",
+        "video-player"
+      ]
+    },
+    "icode": [
+      "Ten noisy green deerstalkers skip in the studio with four greedy pigeons, and three daring silver fedoras snore."
+    ]
+  },
+  {
+    "settings": {
+      "timezone": "Asia/Tokyo",
+      "keyboard": "jp",
+      "locale": "ja-JP",
+      "layout": "free-space",
+      "filesystem": "btrfs",
+      "hostname": "tokyo-pc",
+      "username": "yuki",
+      "encrypt": true
+    },
+    "icode": [
+      "Fifteen grumpy gray bonnets skate in the nebula with eleven spunky wolves, and fourteen shy coral caps float in the farm with eleven nervous crocodiles, and fifteen gloomy black stetsons climb in the nebula with thirteen prickly hedgehogs, and five snappy maroon helmets sigh."
+    ]
+  },
+  {
+    "settings": {
+      "timezone": "Europe/Belgrade",
+      "keyboard": "rs(latin)",
+      "locale": "sr-RS",
+      "layout": "whole-disk-with-swap",
+      "filesystem": "ext4",
+      "software": [
+        "development",
+        "vector-drawing",
+        "pdf-reader"
+      ]
+    },
+    "icode": [
+      "Eight cheerful olive tophats float in the wind with five speckled ostriches, and twelve jumpy navy homburgs party in the laboratory with six perky cats."
+    ]
+  },
+  {
+    "settings": {
+      "wifi": [
+        {
+          "security": "open",
+          "ssid": "Cafe"
+        }
+      ]
+    },
+    "icode": [
+      "Eleven thrifty golden crowns skip in the dungeon with seven chubby pelicans."
+    ]
+  },
+  {
+    "settings": {
+      "timezone": "Europe/Oslo",
+      "keyboard": "no",
+      "locale": "nb-NO",
+      "wifi": [
+        {
+          "security": "wpa2",
+          "ssid": "Hjemme",
+          "password": "hemmelig123"
+        }
+      ]
+    },
+    "icode": [
+      "Seventeen shiny magenta tiaras paint in the hotel with three clumsy foxes.",
+      "Sixteen fancy orange fezzes scurry in the elevator with three drowsy crocodiles, and four calm golden crowns tiptoe in the castle with three speckled horses, and eight witty orange homburgs debug in the bus."
+    ]
+  },
+  {
+    "settings": {
+      "timezone": "Europe/Berlin",
+      "keyboard": "de",
+      "locale": "de-DE",
+      "wifi": [
+        {
+          "security": "wpa3",
+          "ssid": "Café Ü ☕",
+          "password": "Tr0ub4dor&3 \"x\"",
+          "hidden": true
+        },
+        {
+          "security": "open",
+          "ssid": "Gäste"
+        }
+      ]
+    },
+    "icode": [
+      "Five rusty amber bowlers clap in the supermarket with eight fluffy ladybugs.",
+      "Fifteen wise gray homburgs yawn in the valley with six hungry wombats, and six sparkly crimson partyhats stroll in the basement with six rowdy dragonflies, and nine happy coral tiaras argue in the kitchen with eight feisty ducks, and six merry red bowlers code in the ocean with five picky porcupines, and eight lazy red visors golf in the vineyard with five hungry beetles.",
+      "Nine grumpy indigo kepis sparkle in the mansion with fifteen chatty falcons, and twelve sassy purple caps golf."
+    ]
+  }
+]
