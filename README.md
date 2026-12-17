@@ -70,7 +70,7 @@ icode_settings s;
 char msg[256];
 int rc = icode_decode("Seventeen shiny magenta tiaras paint in the hotel with three clumsy foxes.", &s, msg, sizeof msg);
 if (rc == ICODE_OK)
-	printf("%s %s %s\n", s.timezone, s.keyboard, s.locale);
+    printf("%s %s %s\n", s.timezone, s.keyboard, s.locale);
 ```
 
 * `icode_decode` returns `ICODE_OK`, `ICODE_WRONG` when a word does not fit, or `ICODE_INCOMPLETE` while the code is being typed. `msg` gets the reason, or warnings about settings that are newer than the library. Settings that are not set are `NULL` or empty.
@@ -215,5 +215,5 @@ The fields end where the number 0 would start, or when fewer than 4 bits are lef
 
 ### General info
 
-* Version: 1.0.0
+* Version: 1.0.1
 * License: CC0
