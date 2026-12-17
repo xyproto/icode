@@ -31,3 +31,8 @@ include.txt
 # Executables that may be built in this directory
 /icode2json
 /json2icode
+
+# Test and fuzz programs
+/icode-test
+/icode-fuzz
+/build-data.h

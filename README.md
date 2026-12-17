@@ -2,7 +2,7 @@
 
 Installation code encoder and decoder.
 
-Imagine if users could configure timezone, keyboard, wifi password etc one (1!) time, and then use this code for each new installation of Arch Linux, Debian, FreeBSD, HaikuOS and possibly even Windows!
+Imagine if users could configure timezone, keyboard, language and user name one (1!) time, and then use this code for each new installation of Arch Linux, Debian, FreeBSD, HaikuOS and possibly even Windows!
 
 That is the goal of this project.
 
@@ -21,50 +21,44 @@ Decoded into JSON this becomes:
 }
 ```
 
-Each Wi-Fi network gets a sentence of its own, so the settings can be shared without sharing the Wi-Fi password:
+A code only holds settings that are fine to share: no passwords and no network names. Everything else is set up after the installation.
 
-    Sixteen fancy orange fezzes scurry in the elevator with three drowsy crocodiles, and four calm golden crowns tiptoe in the castle with three speckled horses, and eight witty orange homburgs debug in the bus.
+Then the user can remember their sentence once, or write it down, and use it forever.
 
-```json
-{
-  "icode": 1,
-  "wifi": [
-    {
-      "security": "wpa2",
-      "ssid": "Hjemme",
-      "password": "hemmelig123"
-    }
-  ]
-}
-```
-
-Then the user can remember their sentences once, or write them down, and use them forever.
-
-This project comes with a decoder and an encoder reference application, written in Go, and a C library for installers.
+This project is a C library for installers, in one header, and two small programs that turn codes into JSON and back.
 
 The license is CC0 so that absolutely everyone can use it, with no need to give credits.
 
 Please adopt it and make everyones lives easier, and more fun.
+
+## Building
+
+```sh
+make
+make test
+make install PREFIX=/usr DESTDIR="$pkgdir"
+```
+
+`make install` installs `icode2json`, `json2icode`, the headers, `icode.pc` and `icode.schema.json`. `make fuzz` runs the decoder under libFuzzer with clang, for `FUZZTIME` seconds. After a registry has changed, `make data` remakes `icode_data.h` and `icode.schema.json`, and `make test` checks that they are up to date.
 
 ## Using the tools
 
 ```sh
 echo '{"timezone":"Europe/Oslo","keyboard":"no","locale":"nb-NO"}' | json2icode
 icode2json Seventeen shiny magenta tiaras paint in the hotel with three clumsy foxes.
-icode2json --list software
+icode2json --list locales
+icode2json --schema
 ```
 
-`icode2json` prints JSON that follows `icode.schema.json`. It reads the sentences from its arguments or from standard input. It exits with 0 for a valid code, 1 when a word does not fit, and 2 when the code is not complete or does not match yet, which is useful for checking a code while it is being typed. `json2icode` prints one sentence per line: the settings first, then one per Wi-Fi network.
-
-Installers can run the two tools, or use the Go package `github.com/xyproto/icode` directly.
+`icode2json` prints JSON that follows `icode.schema.json`. It reads the sentence from its arguments or from standard input. It exits with 0 for a valid code, 1 when a word does not fit or the code is not valid, and 2 when the code is not complete or does not match yet, which is useful for checking a code while it is being typed. Warnings about settings that are newer than the program go to standard error. `json2icode` reads JSON in the same form and prints the sentence.
 
 ## Using the C library
 
-`icode.h` is a C99 library in one header, with its data in `icode_data.h`. It has no dependencies beyond the C library, never allocates memory, and also builds as C++. Define `ICODE_IMPLEMENTATION` in one source file before including it:
+`icode.h` is a C99 library in one header, with its data in `icode_data.h`. It has no dependencies beyond the C library, never allocates memory, and also builds as C++. `pkg-config --cflags icode` gives the include path. Define `ICODE_IMPLEMENTATION` in one source file before including it:
 
 ```c
 #define ICODE_IMPLEMENTATION
-#include "icode.h"
+#include <icode.h>
 
 icode_settings s;
 char msg[256];
@@ -73,11 +67,10 @@ if (rc == ICODE_OK)
     printf("%s %s %s\n", s.timezone, s.keyboard, s.locale);
 ```
 
-* `icode_decode` returns `ICODE_OK`, `ICODE_WRONG` when a word does not fit, or `ICODE_INCOMPLETE` while the code is being typed. `msg` gets the reason, or warnings about settings that are newer than the library. Settings that are not set are `NULL` or empty.
-* `icode_encode` writes the sentences to a buffer, one per line.
-* `icode_registry("software", &entries)` gives the codes and English names of a registry.
-
-`go test` checks the C library against the Go package, and `ICODE_UPDATE=1 go test` remakes `icode_data.h` and `icode.schema.json` after a registry has changed.
+* `icode_decode` returns `ICODE_OK`, `ICODE_WRONG` when a word does not fit or the code is not valid, or `ICODE_INCOMPLETE` while the code is being typed. `msg` gets the reason, or warnings about settings that are newer than the library. Settings that are not set are `NULL`, empty or 0. `formats` is the same as `locale` when the code does not set it.
+* `icode_encode` writes the sentence to a buffer.
+* `icode_registry("locales", &entries)` gives the codes and English names of a registry, and `icode_os_flags("tinyhat", &entries)` the flags of an operating system: bit `n` of `osflags` is entry `n`.
+* `icode_username_ok` checks a user name.
 
 ## Typing a code
 
@@ -87,7 +80,7 @@ Installers should accept codes the way people type them:
 * The filler words `in`, `the`, `with`, `and`, `a` and `an` can be left out.
 * Singular and plural both work: `tiara` or `tiaras`, `paint` or `paints`.
 * The first letters of a word are enough when no other word in the same place starts with them, as long as at least three letters are typed.
-* Sentences can come in any order, and a missing full stop between two sentences is fine.
+* A missing full stop at the end is fine.
 
 When a word does not fit, say which word it is and what kind of word belongs there: “dessert” does not fit here. Word 6 is a place, like “attic”.
 
@@ -97,29 +90,47 @@ When a word does not fit, say which word it is and what kind of word belongs the
 
 Every setting is optional. A setting that is left out means “ask the user, or use the default of this installer”. Installers use the settings they support, and should tell the user about the ones they cannot use.
 
-| JSON key     | Value                                                          |
-|--------------|----------------------------------------------------------------|
-| `icode`      | The format version, `1`                                        |
-| `timezone`   | IANA timezone, from `timezones.txt`                            |
-| `keyboard`   | XKB layout, or `layout(variant)`, from `keyboards.txt`         |
-| `locale`     | BCP 47 language tag, from `locales.txt`                        |
-| `layout`     | How to use the disk, from `layouts.txt`                        |
-| `filesystem` | Filesystem for the installed system, from `filesystems.txt`    |
-| `software`   | List of kinds of software to install, from `software.txt`     |
-| `hostname`   | Computer name: lowercase letters, digits and dashes            |
-| `username`   | Name of the first user account                                 |
-| `encrypt`    | `true` to encrypt the disk                                     |
-| `wifi`       | List of networks: `security`, `ssid`, `password`, `hidden`     |
+| JSON key      | Value                                                                  |
+|---------------|------------------------------------------------------------------------|
+| `icode`       | The format version, `1`                                                |
+| `timezone`    | IANA timezone, from `timezones.txt`                                    |
+| `keyboard`    | XKB layout, or `layout(variant)`, from `keyboards.txt`                 |
+| `locale`      | Language, as a BCP 47 language tag, from `locales.txt`                 |
+| `formats`     | Formats for dates, numbers and money, from `locales.txt`. The same as `locale` when left out |
+| `username`    | Preferred name of the first user: `[a-z_][a-z0-9_-]{0,31}`             |
+| `development` | `true` to install development tools                                    |
+| `browser`     | Preferred web browser, from `browsers.txt`                             |
+| `os`          | Settings for one operating system: `name` from `os.txt`, and `flags`   |
 
-Wi-Fi `security` comes from `wifi.txt`. Open networks have no password. Other networks have a password of 8 to 63 printable ASCII characters, or 64 hex digits.
+These are the settings that every installer can use. An operating system can have settings of its own in `os`: `name` says which system they are for, and `flags` lists the ones that are on, from `os-NAME.txt`. When `os` is there, the flags that are left out are off. Other systems ignore `os`.
 
-The `software` list names kinds of software, not programs or packages, so that every OS can install what fits it best. When the code asks for `pdf-reader`, Haiku, Windows, FreeBSD and Ubuntu can each pick their own PDF reader.
+For Tiny Hat, `os-tinyhat.txt` has `freedos`, `orbiton` and `fish`, the extra entries in its boot menu:
+
+```json
+{
+  "icode": 1,
+  "timezone": "Europe/Oslo",
+  "keyboard": "no",
+  "locale": "en-US",
+  "formats": "nb-NO",
+  "username": "alexander",
+  "development": true,
+  "browser": "firefox",
+  "os": {
+    "name": "tinyhat",
+    "flags": ["freedos", "orbiton", "fish"]
+  }
+}
+```
+
+    Two grumpy gray panamas relax in the bathtub with fifteen bossy woodpeckers, and eight cheerful indigo nightcaps camp in the dungeon with eight toothy puffins, and seven quirky lime trilbies chuckle in the orchard with twelve hasty crocodiles, and fifteen merry teal toques bake.
 
 ## The registries
 
 The `.txt` files are the registries. Each line is a code, a tab and an English name. Codes are stored as their position in the file, so:
 
 * **Registries are append-only.** New entries go at the end. Entries are never removed, renamed or moved.
+* An operating system in `os.txt` gets its flags in `os-NAME.txt`, at most 32.
 * `words.txt` never changes.
 
 ## The format
@@ -187,20 +198,22 @@ The fields end where the number 0 would start, or when fewer than 4 bits are lef
 
 **Kind 0, settings.** The fixed part is three numbers: timezone, keyboard and locale. 0 means not set, and n means line n of the registry. Fields:
 
-| Id | Type | Setting                                          |
-|----|------|--------------------------------------------------|
-| 1  | 0    | `layout`, the line in `layouts.txt` counted from 0 |
-| 2  | 0    | `filesystem`, counted from 0                     |
-| 3  | 2    | `software`, lines counted from 0, smallest first |
-| 4  | 1    | `hostname`                                       |
-| 5  | 1    | `username`                                       |
-| 6  | 0    | `encrypt`, 1 for true                            |
+| Id | Type | Setting                                                                     |
+|----|------|-----------------------------------------------------------------------------|
+| 1  | 0    | `formats`, the line in `locales.txt` counted from 0, left out when it is the locale |
+| 2  | 1    | `username`, refused when it does not match `[a-z_][a-z0-9_-]{0,31}`        |
+| 3  | 0    | `development`, 1 for true                                                   |
+| 4  | 0    | `browser`, the line in `browsers.txt` counted from 0                        |
+| 5  | 2    | `os`: the line in `os.txt` counted from 0, then the flags as a number where bit n is line n of `os-NAME.txt`. More numbers may follow later |
 
-**Kind 1, a Wi-Fi network.** The fixed part is the security, counted from 0 in `wifi.txt`, then the SSID as text, then the password as text unless the network is open. Fields:
+A code has one settings sentence. Sentences of other kinds are left out with a warning, so a new kind can be added later.
 
-| Id | Type | Setting                |
-|----|------|------------------------|
-| 1  | 0    | `hidden`, 1 for true   |
+### Limits
+
+* A code has at most 512 words, not counting the filler words. Longer input is refused.
+* Field ids are at most 1000000.
+* A text holds no zero byte.
+* Decoders remember where a sentence can not start, so that trying every way to split the words takes at most about 90 000 sentence checks (512 starts, times the 171 sentence lengths up to 512 words).
 
 ### Growing the format
 
@@ -211,9 +224,9 @@ The fields end where the number 0 would start, or when fewer than 4 bits are lef
 
 ## Implementing ICODE
 
-`testdata/vectors.json` has settings with the sentences they must encode to. An implementation that encodes and decodes all of them, and passes the typing rules above, can read and write codes from every other implementation.
+`testdata/vectors.txt` has settings with the sentences they must encode to, and codes that must be refused or give warnings, with the messages. `make test` runs them. An implementation that encodes and decodes all of them, and passes the typing rules above, can read and write codes from every other implementation.
 
 ### General info
 
-* Version: 1.0.1
+* Version: 1.0.3
 * License: CC0

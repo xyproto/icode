@@ -828,12 +828,12 @@ static int icode_unsentence(const int *idx, int words, icode_part *d, const char
 	all.pos = 0;
 	for (i = 0; i < words; i++)
 		if (icode_put(&all, (uint64_t)idx[i], icode_slots[i % ICODE_UNIT].bits))
-			return -1;
+			return -2;
 	for (k = 0; k < ICODE_CHECK_BITS; k++)
 		check = check << 1 | all.b[k];
 	icode_whiten(all.b + ICODE_CHECK_BITS, all.n - ICODE_CHECK_BITS, check);
 	if (icode_checksum(all.b + ICODE_CHECK_BITS, all.n - ICODE_CHECK_BITS, all.n) != check)
-		return -1;
+		return -2;
 	all.pos = ICODE_CHECK_BITS;
 	return icode_payload(&all, d, err);
 }
@@ -844,6 +844,7 @@ typedef struct {
 	int *lens;
 	int nlens;
 	int best;
+	const char *payload_error;
 	unsigned char failed[ICODE_MAX_WORDS + 1];
 	icode_part d;
 } icode_search;
@@ -860,7 +861,13 @@ static int icode_segment(icode_search *q, int at, int n)
 		bad = n;
 	for (k = 1; k <= bad; k++) {
 		const char *err = NULL;
-		if (!icode_valid_count(k) || icode_unsentence(q->idx + at, k, &q->d, &err))
+		int rc;
+		if (!icode_valid_count(k))
+			continue;
+		rc = icode_unsentence(q->idx + at, k, &q->d, &err);
+		if (rc == -1 && at == 0 && k == n)
+			q->payload_error = err;
+		if (rc)
 			continue;
 		q->lens[q->nlens++] = k;
 		if (icode_segment(q, at + k, n - k))
@@ -974,6 +981,10 @@ int icode_decode(const char *text, icode_settings *s, char *msg, size_t msgsize)
 			memset(s, 0, sizeof *s);
 			if (msg && msgsize)
 				msg[0] = 0;
+			if (q.payload_error) {
+				icode_say(&m, "%s%s", q.payload_error, NULL);
+				return ICODE_WRONG;
+			}
 			return icode_explain(tokens + end - q.best, q.best, idx + end - q.best, &m);
 		}
 		at = start;

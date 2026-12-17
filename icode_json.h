@@ -6,6 +6,12 @@
 
 #include "icode.h"
 
+#if defined(__GNUC__)
+#define ICODE_JSON_API static __attribute__((unused))
+#else
+#define ICODE_JSON_API static
+#endif
+
 typedef struct {
 	icode_settings s;
 	char pool[2048];
@@ -245,7 +251,7 @@ static int icode_jos(icode_jr *r, icode_json *j)
 	return 0;
 }
 
-static int icode_json_read(const char *text, size_t len, icode_json *j, char *msg, size_t msgsize)
+ICODE_JSON_API int icode_json_read(const char *text, size_t len, icode_json *j, char *msg, size_t msgsize)
 {
 	static const char *const keys[] = { "icode", "timezone", "keyboard", "locale", "formats", "username", "development", "browser", "os" };
 	icode_jr r;
@@ -331,7 +337,7 @@ static int icode_json_read(const char *text, size_t len, icode_json *j, char *ms
 	return 0;
 }
 
-static void icode_json_quote(FILE *f, const char *s)
+ICODE_JSON_API void icode_json_quote(FILE *f, const char *s)
 {
 	fputc('"', f);
 	for (; *s; s++) {
@@ -346,7 +352,7 @@ static void icode_json_quote(FILE *f, const char *s)
 	fputc('"', f);
 }
 
-static void icode_json_write(FILE *f, const icode_settings *s, int pretty)
+ICODE_JSON_API void icode_json_write(FILE *f, const icode_settings *s, int pretty)
 {
 	const char *keys[] = { "timezone", "keyboard", "locale", "formats", "username", "browser" };
 	const char *vals[6];

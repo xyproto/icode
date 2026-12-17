@@ -26,6 +26,7 @@ entries() {
 	printf '\t{ 0, 0 }\n};\n\n'
 }
 main() {
+	out=${1:-icode_data.h}
 	{
 		printf '#ifndef ICODE_DATA_H\n#define ICODE_DATA_H\n\n'
 		words adjectives 64 1
@@ -50,7 +51,7 @@ main() {
 			[ -z "$os" ] || printf '\t{ "os-%s", icode_os_%s, ICODE_LEN(icode_os_%s) - 1 },\n' "$os" "$ident" "$ident"
 		done
 		printf '};\n\n#endif\n'
-	} >icode_data.h.tmp
-	mv -f icode_data.h.tmp icode_data.h
+	} >"$out.tmp"
+	mv -f "$out.tmp" "$out"
 }
-main "$@"
+main "$@"; exit

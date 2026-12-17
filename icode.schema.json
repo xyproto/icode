@@ -13,2329 +13,762 @@
     "timezone": {
       "description": "IANA timezone.",
       "type": "string",
-      "oneOf": [
-        {
-          "const": "UTC"
-        },
-        {
-          "const": "Africa/Abidjan"
-        },
-        {
-          "const": "Africa/Accra"
-        },
-        {
-          "const": "Africa/Addis_Ababa"
-        },
-        {
-          "const": "Africa/Algiers"
-        },
-        {
-          "const": "Africa/Asmara"
-        },
-        {
-          "const": "Africa/Bamako"
-        },
-        {
-          "const": "Africa/Bangui"
-        },
-        {
-          "const": "Africa/Banjul"
-        },
-        {
-          "const": "Africa/Bissau"
-        },
-        {
-          "const": "Africa/Blantyre"
-        },
-        {
-          "const": "Africa/Brazzaville"
-        },
-        {
-          "const": "Africa/Bujumbura"
-        },
-        {
-          "const": "Africa/Cairo"
-        },
-        {
-          "const": "Africa/Casablanca"
-        },
-        {
-          "const": "Africa/Ceuta"
-        },
-        {
-          "const": "Africa/Conakry"
-        },
-        {
-          "const": "Africa/Dakar"
-        },
-        {
-          "const": "Africa/Dar_es_Salaam"
-        },
-        {
-          "const": "Africa/Djibouti"
-        },
-        {
-          "const": "Africa/Douala"
-        },
-        {
-          "const": "Africa/El_Aaiun"
-        },
-        {
-          "const": "Africa/Freetown"
-        },
-        {
-          "const": "Africa/Gaborone"
-        },
-        {
-          "const": "Africa/Harare"
-        },
-        {
-          "const": "Africa/Johannesburg"
-        },
-        {
-          "const": "Africa/Juba"
-        },
-        {
-          "const": "Africa/Kampala"
-        },
-        {
-          "const": "Africa/Khartoum"
-        },
-        {
-          "const": "Africa/Kigali"
-        },
-        {
-          "const": "Africa/Kinshasa"
-        },
-        {
-          "const": "Africa/Lagos"
-        },
-        {
-          "const": "Africa/Libreville"
-        },
-        {
-          "const": "Africa/Lome"
-        },
-        {
-          "const": "Africa/Luanda"
-        },
-        {
-          "const": "Africa/Lubumbashi"
-        },
-        {
-          "const": "Africa/Lusaka"
-        },
-        {
-          "const": "Africa/Malabo"
-        },
-        {
-          "const": "Africa/Maputo"
-        },
-        {
-          "const": "Africa/Maseru"
-        },
-        {
-          "const": "Africa/Mbabane"
-        },
-        {
-          "const": "Africa/Mogadishu"
-        },
-        {
-          "const": "Africa/Monrovia"
-        },
-        {
-          "const": "Africa/Nairobi"
-        },
-        {
-          "const": "Africa/Ndjamena"
-        },
-        {
-          "const": "Africa/Niamey"
-        },
-        {
-          "const": "Africa/Nouakchott"
-        },
-        {
-          "const": "Africa/Ouagadougou"
-        },
-        {
-          "const": "Africa/Porto-Novo"
-        },
-        {
-          "const": "Africa/Sao_Tome"
-        },
-        {
-          "const": "Africa/Tripoli"
-        },
-        {
-          "const": "Africa/Tunis"
-        },
-        {
-          "const": "Africa/Windhoek"
-        },
-        {
-          "const": "America/Adak"
-        },
-        {
-          "const": "America/Anchorage"
-        },
-        {
-          "const": "America/Anguilla"
-        },
-        {
-          "const": "America/Antigua"
-        },
-        {
-          "const": "America/Araguaina"
-        },
-        {
-          "const": "America/Argentina/Buenos_Aires"
-        },
-        {
-          "const": "America/Argentina/Catamarca"
-        },
-        {
-          "const": "America/Argentina/Cordoba"
-        },
-        {
-          "const": "America/Argentina/Jujuy"
-        },
-        {
-          "const": "America/Argentina/La_Rioja"
-        },
-        {
-          "const": "America/Argentina/Mendoza"
-        },
-        {
-          "const": "America/Argentina/Rio_Gallegos"
-        },
-        {
-          "const": "America/Argentina/Salta"
-        },
-        {
-          "const": "America/Argentina/San_Juan"
-        },
-        {
-          "const": "America/Argentina/San_Luis"
-        },
-        {
-          "const": "America/Argentina/Tucuman"
-        },
-        {
-          "const": "America/Argentina/Ushuaia"
-        },
-        {
-          "const": "America/Aruba"
-        },
-        {
-          "const": "America/Asuncion"
-        },
-        {
-          "const": "America/Atikokan"
-        },
-        {
-          "const": "America/Bahia"
-        },
-        {
-          "const": "America/Bahia_Banderas"
-        },
-        {
-          "const": "America/Barbados"
-        },
-        {
-          "const": "America/Belem"
-        },
-        {
-          "const": "America/Belize"
-        },
-        {
-          "const": "America/Blanc-Sablon"
-        },
-        {
-          "const": "America/Boa_Vista"
-        },
-        {
-          "const": "America/Bogota"
-        },
-        {
-          "const": "America/Boise"
-        },
-        {
-          "const": "America/Cambridge_Bay"
-        },
-        {
-          "const": "America/Campo_Grande"
-        },
-        {
-          "const": "America/Cancun"
-        },
-        {
-          "const": "America/Caracas"
-        },
-        {
-          "const": "America/Cayenne"
-        },
-        {
-          "const": "America/Cayman"
-        },
-        {
-          "const": "America/Chicago"
-        },
-        {
-          "const": "America/Chihuahua"
-        },
-        {
-          "const": "America/Ciudad_Juarez"
-        },
-        {
-          "const": "America/Costa_Rica"
-        },
-        {
-          "const": "America/Coyhaique"
-        },
-        {
-          "const": "America/Creston"
-        },
-        {
-          "const": "America/Cuiaba"
-        },
-        {
-          "const": "America/Curacao"
-        },
-        {
-          "const": "America/Danmarkshavn"
-        },
-        {
-          "const": "America/Dawson"
-        },
-        {
-          "const": "America/Dawson_Creek"
-        },
-        {
-          "const": "America/Denver"
-        },
-        {
-          "const": "America/Detroit"
-        },
-        {
-          "const": "America/Dominica"
-        },
-        {
-          "const": "America/Edmonton"
-        },
-        {
-          "const": "America/Eirunepe"
-        },
-        {
-          "const": "America/El_Salvador"
-        },
-        {
-          "const": "America/Fort_Nelson"
-        },
-        {
-          "const": "America/Fortaleza"
-        },
-        {
-          "const": "America/Glace_Bay"
-        },
-        {
-          "const": "America/Goose_Bay"
-        },
-        {
-          "const": "America/Grand_Turk"
-        },
-        {
-          "const": "America/Grenada"
-        },
-        {
-          "const": "America/Guadeloupe"
-        },
-        {
-          "const": "America/Guatemala"
-        },
-        {
-          "const": "America/Guayaquil"
-        },
-        {
-          "const": "America/Guyana"
-        },
-        {
-          "const": "America/Halifax"
-        },
-        {
-          "const": "America/Havana"
-        },
-        {
-          "const": "America/Hermosillo"
-        },
-        {
-          "const": "America/Indiana/Indianapolis"
-        },
-        {
-          "const": "America/Indiana/Knox"
-        },
-        {
-          "const": "America/Indiana/Marengo"
-        },
-        {
-          "const": "America/Indiana/Petersburg"
-        },
-        {
-          "const": "America/Indiana/Tell_City"
-        },
-        {
-          "const": "America/Indiana/Vevay"
-        },
-        {
-          "const": "America/Indiana/Vincennes"
-        },
-        {
-          "const": "America/Indiana/Winamac"
-        },
-        {
-          "const": "America/Inuvik"
-        },
-        {
-          "const": "America/Iqaluit"
-        },
-        {
-          "const": "America/Jamaica"
-        },
-        {
-          "const": "America/Juneau"
-        },
-        {
-          "const": "America/Kentucky/Louisville"
-        },
-        {
-          "const": "America/Kentucky/Monticello"
-        },
-        {
-          "const": "America/Kralendijk"
-        },
-        {
-          "const": "America/La_Paz"
-        },
-        {
-          "const": "America/Lima"
-        },
-        {
-          "const": "America/Los_Angeles"
-        },
-        {
-          "const": "America/Lower_Princes"
-        },
-        {
-          "const": "America/Maceio"
-        },
-        {
-          "const": "America/Managua"
-        },
-        {
-          "const": "America/Manaus"
-        },
-        {
-          "const": "America/Marigot"
-        },
-        {
-          "const": "America/Martinique"
-        },
-        {
-          "const": "America/Matamoros"
-        },
-        {
-          "const": "America/Mazatlan"
-        },
-        {
-          "const": "America/Menominee"
-        },
-        {
-          "const": "America/Merida"
-        },
-        {
-          "const": "America/Metlakatla"
-        },
-        {
-          "const": "America/Mexico_City"
-        },
-        {
-          "const": "America/Miquelon"
-        },
-        {
-          "const": "America/Moncton"
-        },
-        {
-          "const": "America/Monterrey"
-        },
-        {
-          "const": "America/Montevideo"
-        },
-        {
-          "const": "America/Montserrat"
-        },
-        {
-          "const": "America/Nassau"
-        },
-        {
-          "const": "America/New_York"
-        },
-        {
-          "const": "America/Nome"
-        },
-        {
-          "const": "America/Noronha"
-        },
-        {
-          "const": "America/North_Dakota/Beulah"
-        },
-        {
-          "const": "America/North_Dakota/Center"
-        },
-        {
-          "const": "America/North_Dakota/New_Salem"
-        },
-        {
-          "const": "America/Nuuk"
-        },
-        {
-          "const": "America/Ojinaga"
-        },
-        {
-          "const": "America/Panama"
-        },
-        {
-          "const": "America/Paramaribo"
-        },
-        {
-          "const": "America/Phoenix"
-        },
-        {
-          "const": "America/Port-au-Prince"
-        },
-        {
-          "const": "America/Port_of_Spain"
-        },
-        {
-          "const": "America/Porto_Velho"
-        },
-        {
-          "const": "America/Puerto_Rico"
-        },
-        {
-          "const": "America/Punta_Arenas"
-        },
-        {
-          "const": "America/Rankin_Inlet"
-        },
-        {
-          "const": "America/Recife"
-        },
-        {
-          "const": "America/Regina"
-        },
-        {
-          "const": "America/Resolute"
-        },
-        {
-          "const": "America/Rio_Branco"
-        },
-        {
-          "const": "America/Santarem"
-        },
-        {
-          "const": "America/Santiago"
-        },
-        {
-          "const": "America/Santo_Domingo"
-        },
-        {
-          "const": "America/Sao_Paulo"
-        },
-        {
-          "const": "America/Scoresbysund"
-        },
-        {
-          "const": "America/Sitka"
-        },
-        {
-          "const": "America/St_Barthelemy"
-        },
-        {
-          "const": "America/St_Johns"
-        },
-        {
-          "const": "America/St_Kitts"
-        },
-        {
-          "const": "America/St_Lucia"
-        },
-        {
-          "const": "America/St_Thomas"
-        },
-        {
-          "const": "America/St_Vincent"
-        },
-        {
-          "const": "America/Swift_Current"
-        },
-        {
-          "const": "America/Tegucigalpa"
-        },
-        {
-          "const": "America/Thule"
-        },
-        {
-          "const": "America/Tijuana"
-        },
-        {
-          "const": "America/Toronto"
-        },
-        {
-          "const": "America/Tortola"
-        },
-        {
-          "const": "America/Vancouver"
-        },
-        {
-          "const": "America/Whitehorse"
-        },
-        {
-          "const": "America/Winnipeg"
-        },
-        {
-          "const": "America/Yakutat"
-        },
-        {
-          "const": "Antarctica/Casey"
-        },
-        {
-          "const": "Antarctica/Davis"
-        },
-        {
-          "const": "Antarctica/DumontDUrville"
-        },
-        {
-          "const": "Antarctica/Macquarie"
-        },
-        {
-          "const": "Antarctica/Mawson"
-        },
-        {
-          "const": "Antarctica/McMurdo"
-        },
-        {
-          "const": "Antarctica/Palmer"
-        },
-        {
-          "const": "Antarctica/Rothera"
-        },
-        {
-          "const": "Antarctica/Syowa"
-        },
-        {
-          "const": "Antarctica/Troll"
-        },
-        {
-          "const": "Antarctica/Vostok"
-        },
-        {
-          "const": "Arctic/Longyearbyen"
-        },
-        {
-          "const": "Asia/Aden"
-        },
-        {
-          "const": "Asia/Almaty"
-        },
-        {
-          "const": "Asia/Amman"
-        },
-        {
-          "const": "Asia/Anadyr"
-        },
-        {
-          "const": "Asia/Aqtau"
-        },
-        {
-          "const": "Asia/Aqtobe"
-        },
-        {
-          "const": "Asia/Ashgabat"
-        },
-        {
-          "const": "Asia/Atyrau"
-        },
-        {
-          "const": "Asia/Baghdad"
-        },
-        {
-          "const": "Asia/Bahrain"
-        },
-        {
-          "const": "Asia/Baku"
-        },
-        {
-          "const": "Asia/Bangkok"
-        },
-        {
-          "const": "Asia/Barnaul"
-        },
-        {
-          "const": "Asia/Beirut"
-        },
-        {
-          "const": "Asia/Bishkek"
-        },
-        {
-          "const": "Asia/Brunei"
-        },
-        {
-          "const": "Asia/Chita"
-        },
-        {
-          "const": "Asia/Colombo"
-        },
-        {
-          "const": "Asia/Damascus"
-        },
-        {
-          "const": "Asia/Dhaka"
-        },
-        {
-          "const": "Asia/Dili"
-        },
-        {
-          "const": "Asia/Dubai"
-        },
-        {
-          "const": "Asia/Dushanbe"
-        },
-        {
-          "const": "Asia/Famagusta"
-        },
-        {
-          "const": "Asia/Gaza"
-        },
-        {
-          "const": "Asia/Hebron"
-        },
-        {
-          "const": "Asia/Ho_Chi_Minh"
-        },
-        {
-          "const": "Asia/Hong_Kong"
-        },
-        {
-          "const": "Asia/Hovd"
-        },
-        {
-          "const": "Asia/Irkutsk"
-        },
-        {
-          "const": "Asia/Jakarta"
-        },
-        {
-          "const": "Asia/Jayapura"
-        },
-        {
-          "const": "Asia/Jerusalem"
-        },
-        {
-          "const": "Asia/Kabul"
-        },
-        {
-          "const": "Asia/Kamchatka"
-        },
-        {
-          "const": "Asia/Karachi"
-        },
-        {
-          "const": "Asia/Kathmandu"
-        },
-        {
-          "const": "Asia/Khandyga"
-        },
-        {
-          "const": "Asia/Kolkata"
-        },
-        {
-          "const": "Asia/Krasnoyarsk"
-        },
-        {
-          "const": "Asia/Kuala_Lumpur"
-        },
-        {
-          "const": "Asia/Kuching"
-        },
-        {
-          "const": "Asia/Kuwait"
-        },
-        {
-          "const": "Asia/Macau"
-        },
-        {
-          "const": "Asia/Magadan"
-        },
-        {
-          "const": "Asia/Makassar"
-        },
-        {
-          "const": "Asia/Manila"
-        },
-        {
-          "const": "Asia/Muscat"
-        },
-        {
-          "const": "Asia/Nicosia"
-        },
-        {
-          "const": "Asia/Novokuznetsk"
-        },
-        {
-          "const": "Asia/Novosibirsk"
-        },
-        {
-          "const": "Asia/Omsk"
-        },
-        {
-          "const": "Asia/Oral"
-        },
-        {
-          "const": "Asia/Phnom_Penh"
-        },
-        {
-          "const": "Asia/Pontianak"
-        },
-        {
-          "const": "Asia/Pyongyang"
-        },
-        {
-          "const": "Asia/Qatar"
-        },
-        {
-          "const": "Asia/Qostanay"
-        },
-        {
-          "const": "Asia/Qyzylorda"
-        },
-        {
-          "const": "Asia/Riyadh"
-        },
-        {
-          "const": "Asia/Sakhalin"
-        },
-        {
-          "const": "Asia/Samarkand"
-        },
-        {
-          "const": "Asia/Seoul"
-        },
-        {
-          "const": "Asia/Shanghai"
-        },
-        {
-          "const": "Asia/Singapore"
-        },
-        {
-          "const": "Asia/Srednekolymsk"
-        },
-        {
-          "const": "Asia/Taipei"
-        },
-        {
-          "const": "Asia/Tashkent"
-        },
-        {
-          "const": "Asia/Tbilisi"
-        },
-        {
-          "const": "Asia/Tehran"
-        },
-        {
-          "const": "Asia/Thimphu"
-        },
-        {
-          "const": "Asia/Tokyo"
-        },
-        {
-          "const": "Asia/Tomsk"
-        },
-        {
-          "const": "Asia/Ulaanbaatar"
-        },
-        {
-          "const": "Asia/Urumqi"
-        },
-        {
-          "const": "Asia/Ust-Nera"
-        },
-        {
-          "const": "Asia/Vientiane"
-        },
-        {
-          "const": "Asia/Vladivostok"
-        },
-        {
-          "const": "Asia/Yakutsk"
-        },
-        {
-          "const": "Asia/Yangon"
-        },
-        {
-          "const": "Asia/Yekaterinburg"
-        },
-        {
-          "const": "Asia/Yerevan"
-        },
-        {
-          "const": "Atlantic/Azores"
-        },
-        {
-          "const": "Atlantic/Bermuda"
-        },
-        {
-          "const": "Atlantic/Canary"
-        },
-        {
-          "const": "Atlantic/Cape_Verde"
-        },
-        {
-          "const": "Atlantic/Faroe"
-        },
-        {
-          "const": "Atlantic/Madeira"
-        },
-        {
-          "const": "Atlantic/Reykjavik"
-        },
-        {
-          "const": "Atlantic/South_Georgia"
-        },
-        {
-          "const": "Atlantic/St_Helena"
-        },
-        {
-          "const": "Atlantic/Stanley"
-        },
-        {
-          "const": "Australia/Adelaide"
-        },
-        {
-          "const": "Australia/Brisbane"
-        },
-        {
-          "const": "Australia/Broken_Hill"
-        },
-        {
-          "const": "Australia/Darwin"
-        },
-        {
-          "const": "Australia/Eucla"
-        },
-        {
-          "const": "Australia/Hobart"
-        },
-        {
-          "const": "Australia/Lindeman"
-        },
-        {
-          "const": "Australia/Lord_Howe"
-        },
-        {
-          "const": "Australia/Melbourne"
-        },
-        {
-          "const": "Australia/Perth"
-        },
-        {
-          "const": "Australia/Sydney"
-        },
-        {
-          "const": "Europe/Amsterdam"
-        },
-        {
-          "const": "Europe/Andorra"
-        },
-        {
-          "const": "Europe/Astrakhan"
-        },
-        {
-          "const": "Europe/Athens"
-        },
-        {
-          "const": "Europe/Belgrade"
-        },
-        {
-          "const": "Europe/Berlin"
-        },
-        {
-          "const": "Europe/Bratislava"
-        },
-        {
-          "const": "Europe/Brussels"
-        },
-        {
-          "const": "Europe/Bucharest"
-        },
-        {
-          "const": "Europe/Budapest"
-        },
-        {
-          "const": "Europe/Busingen"
-        },
-        {
-          "const": "Europe/Chisinau"
-        },
-        {
-          "const": "Europe/Copenhagen"
-        },
-        {
-          "const": "Europe/Dublin"
-        },
-        {
-          "const": "Europe/Gibraltar"
-        },
-        {
-          "const": "Europe/Guernsey"
-        },
-        {
-          "const": "Europe/Helsinki"
-        },
-        {
-          "const": "Europe/Isle_of_Man"
-        },
-        {
-          "const": "Europe/Istanbul"
-        },
-        {
-          "const": "Europe/Jersey"
-        },
-        {
-          "const": "Europe/Kaliningrad"
-        },
-        {
-          "const": "Europe/Kirov"
-        },
-        {
-          "const": "Europe/Kyiv"
-        },
-        {
-          "const": "Europe/Lisbon"
-        },
-        {
-          "const": "Europe/Ljubljana"
-        },
-        {
-          "const": "Europe/London"
-        },
-        {
-          "const": "Europe/Luxembourg"
-        },
-        {
-          "const": "Europe/Madrid"
-        },
-        {
-          "const": "Europe/Malta"
-        },
-        {
-          "const": "Europe/Mariehamn"
-        },
-        {
-          "const": "Europe/Minsk"
-        },
-        {
-          "const": "Europe/Monaco"
-        },
-        {
-          "const": "Europe/Moscow"
-        },
-        {
-          "const": "Europe/Oslo"
-        },
-        {
-          "const": "Europe/Paris"
-        },
-        {
-          "const": "Europe/Podgorica"
-        },
-        {
-          "const": "Europe/Prague"
-        },
-        {
-          "const": "Europe/Riga"
-        },
-        {
-          "const": "Europe/Rome"
-        },
-        {
-          "const": "Europe/Samara"
-        },
-        {
-          "const": "Europe/San_Marino"
-        },
-        {
-          "const": "Europe/Sarajevo"
-        },
-        {
-          "const": "Europe/Saratov"
-        },
-        {
-          "const": "Europe/Simferopol"
-        },
-        {
-          "const": "Europe/Skopje"
-        },
-        {
-          "const": "Europe/Sofia"
-        },
-        {
-          "const": "Europe/Stockholm"
-        },
-        {
-          "const": "Europe/Tallinn"
-        },
-        {
-          "const": "Europe/Tirane"
-        },
-        {
-          "const": "Europe/Ulyanovsk"
-        },
-        {
-          "const": "Europe/Vaduz"
-        },
-        {
-          "const": "Europe/Vatican"
-        },
-        {
-          "const": "Europe/Vienna"
-        },
-        {
-          "const": "Europe/Vilnius"
-        },
-        {
-          "const": "Europe/Volgograd"
-        },
-        {
-          "const": "Europe/Warsaw"
-        },
-        {
-          "const": "Europe/Zagreb"
-        },
-        {
-          "const": "Europe/Zurich"
-        },
-        {
-          "const": "Indian/Antananarivo"
-        },
-        {
-          "const": "Indian/Chagos"
-        },
-        {
-          "const": "Indian/Christmas"
-        },
-        {
-          "const": "Indian/Cocos"
-        },
-        {
-          "const": "Indian/Comoro"
-        },
-        {
-          "const": "Indian/Kerguelen"
-        },
-        {
-          "const": "Indian/Mahe"
-        },
-        {
-          "const": "Indian/Maldives"
-        },
-        {
-          "const": "Indian/Mauritius"
-        },
-        {
-          "const": "Indian/Mayotte"
-        },
-        {
-          "const": "Indian/Reunion"
-        },
-        {
-          "const": "Pacific/Apia"
-        },
-        {
-          "const": "Pacific/Auckland"
-        },
-        {
-          "const": "Pacific/Bougainville"
-        },
-        {
-          "const": "Pacific/Chatham"
-        },
-        {
-          "const": "Pacific/Chuuk"
-        },
-        {
-          "const": "Pacific/Easter"
-        },
-        {
-          "const": "Pacific/Efate"
-        },
-        {
-          "const": "Pacific/Fakaofo"
-        },
-        {
-          "const": "Pacific/Fiji"
-        },
-        {
-          "const": "Pacific/Funafuti"
-        },
-        {
-          "const": "Pacific/Galapagos"
-        },
-        {
-          "const": "Pacific/Gambier"
-        },
-        {
-          "const": "Pacific/Guadalcanal"
-        },
-        {
-          "const": "Pacific/Guam"
-        },
-        {
-          "const": "Pacific/Honolulu"
-        },
-        {
-          "const": "Pacific/Kanton"
-        },
-        {
-          "const": "Pacific/Kiritimati"
-        },
-        {
-          "const": "Pacific/Kosrae"
-        },
-        {
-          "const": "Pacific/Kwajalein"
-        },
-        {
-          "const": "Pacific/Majuro"
-        },
-        {
-          "const": "Pacific/Marquesas"
-        },
-        {
-          "const": "Pacific/Midway"
-        },
-        {
-          "const": "Pacific/Nauru"
-        },
-        {
-          "const": "Pacific/Niue"
-        },
-        {
-          "const": "Pacific/Norfolk"
-        },
-        {
-          "const": "Pacific/Noumea"
-        },
-        {
-          "const": "Pacific/Pago_Pago"
-        },
-        {
-          "const": "Pacific/Palau"
-        },
-        {
-          "const": "Pacific/Pitcairn"
-        },
-        {
-          "const": "Pacific/Pohnpei"
-        },
-        {
-          "const": "Pacific/Port_Moresby"
-        },
-        {
-          "const": "Pacific/Rarotonga"
-        },
-        {
-          "const": "Pacific/Saipan"
-        },
-        {
-          "const": "Pacific/Tahiti"
-        },
-        {
-          "const": "Pacific/Tarawa"
-        },
-        {
-          "const": "Pacific/Tongatapu"
-        },
-        {
-          "const": "Pacific/Wake"
-        },
-        {
-          "const": "Pacific/Wallis"
-        }
+      "enum": [
+        "UTC",
+        "Africa/Abidjan",
+        "Africa/Accra",
+        "Africa/Addis_Ababa",
+        "Africa/Algiers",
+        "Africa/Asmara",
+        "Africa/Bamako",
+        "Africa/Bangui",
+        "Africa/Banjul",
+        "Africa/Bissau",
+        "Africa/Blantyre",
+        "Africa/Brazzaville",
+        "Africa/Bujumbura",
+        "Africa/Cairo",
+        "Africa/Casablanca",
+        "Africa/Ceuta",
+        "Africa/Conakry",
+        "Africa/Dakar",
+        "Africa/Dar_es_Salaam",
+        "Africa/Djibouti",
+        "Africa/Douala",
+        "Africa/El_Aaiun",
+        "Africa/Freetown",
+        "Africa/Gaborone",
+        "Africa/Harare",
+        "Africa/Johannesburg",
+        "Africa/Juba",
+        "Africa/Kampala",
+        "Africa/Khartoum",
+        "Africa/Kigali",
+        "Africa/Kinshasa",
+        "Africa/Lagos",
+        "Africa/Libreville",
+        "Africa/Lome",
+        "Africa/Luanda",
+        "Africa/Lubumbashi",
+        "Africa/Lusaka",
+        "Africa/Malabo",
+        "Africa/Maputo",
+        "Africa/Maseru",
+        "Africa/Mbabane",
+        "Africa/Mogadishu",
+        "Africa/Monrovia",
+        "Africa/Nairobi",
+        "Africa/Ndjamena",
+        "Africa/Niamey",
+        "Africa/Nouakchott",
+        "Africa/Ouagadougou",
+        "Africa/Porto-Novo",
+        "Africa/Sao_Tome",
+        "Africa/Tripoli",
+        "Africa/Tunis",
+        "Africa/Windhoek",
+        "America/Adak",
+        "America/Anchorage",
+        "America/Anguilla",
+        "America/Antigua",
+        "America/Araguaina",
+        "America/Argentina/Buenos_Aires",
+        "America/Argentina/Catamarca",
+        "America/Argentina/Cordoba",
+        "America/Argentina/Jujuy",
+        "America/Argentina/La_Rioja",
+        "America/Argentina/Mendoza",
+        "America/Argentina/Rio_Gallegos",
+        "America/Argentina/Salta",
+        "America/Argentina/San_Juan",
+        "America/Argentina/San_Luis",
+        "America/Argentina/Tucuman",
+        "America/Argentina/Ushuaia",
+        "America/Aruba",
+        "America/Asuncion",
+        "America/Atikokan",
+        "America/Bahia",
+        "America/Bahia_Banderas",
+        "America/Barbados",
+        "America/Belem",
+        "America/Belize",
+        "America/Blanc-Sablon",
+        "America/Boa_Vista",
+        "America/Bogota",
+        "America/Boise",
+        "America/Cambridge_Bay",
+        "America/Campo_Grande",
+        "America/Cancun",
+        "America/Caracas",
+        "America/Cayenne",
+        "America/Cayman",
+        "America/Chicago",
+        "America/Chihuahua",
+        "America/Ciudad_Juarez",
+        "America/Costa_Rica",
+        "America/Coyhaique",
+        "America/Creston",
+        "America/Cuiaba",
+        "America/Curacao",
+        "America/Danmarkshavn",
+        "America/Dawson",
+        "America/Dawson_Creek",
+        "America/Denver",
+        "America/Detroit",
+        "America/Dominica",
+        "America/Edmonton",
+        "America/Eirunepe",
+        "America/El_Salvador",
+        "America/Fort_Nelson",
+        "America/Fortaleza",
+        "America/Glace_Bay",
+        "America/Goose_Bay",
+        "America/Grand_Turk",
+        "America/Grenada",
+        "America/Guadeloupe",
+        "America/Guatemala",
+        "America/Guayaquil",
+        "America/Guyana",
+        "America/Halifax",
+        "America/Havana",
+        "America/Hermosillo",
+        "America/Indiana/Indianapolis",
+        "America/Indiana/Knox",
+        "America/Indiana/Marengo",
+        "America/Indiana/Petersburg",
+        "America/Indiana/Tell_City",
+        "America/Indiana/Vevay",
+        "America/Indiana/Vincennes",
+        "America/Indiana/Winamac",
+        "America/Inuvik",
+        "America/Iqaluit",
+        "America/Jamaica",
+        "America/Juneau",
+        "America/Kentucky/Louisville",
+        "America/Kentucky/Monticello",
+        "America/Kralendijk",
+        "America/La_Paz",
+        "America/Lima",
+        "America/Los_Angeles",
+        "America/Lower_Princes",
+        "America/Maceio",
+        "America/Managua",
+        "America/Manaus",
+        "America/Marigot",
+        "America/Martinique",
+        "America/Matamoros",
+        "America/Mazatlan",
+        "America/Menominee",
+        "America/Merida",
+        "America/Metlakatla",
+        "America/Mexico_City",
+        "America/Miquelon",
+        "America/Moncton",
+        "America/Monterrey",
+        "America/Montevideo",
+        "America/Montserrat",
+        "America/Nassau",
+        "America/New_York",
+        "America/Nome",
+        "America/Noronha",
+        "America/North_Dakota/Beulah",
+        "America/North_Dakota/Center",
+        "America/North_Dakota/New_Salem",
+        "America/Nuuk",
+        "America/Ojinaga",
+        "America/Panama",
+        "America/Paramaribo",
+        "America/Phoenix",
+        "America/Port-au-Prince",
+        "America/Port_of_Spain",
+        "America/Porto_Velho",
+        "America/Puerto_Rico",
+        "America/Punta_Arenas",
+        "America/Rankin_Inlet",
+        "America/Recife",
+        "America/Regina",
+        "America/Resolute",
+        "America/Rio_Branco",
+        "America/Santarem",
+        "America/Santiago",
+        "America/Santo_Domingo",
+        "America/Sao_Paulo",
+        "America/Scoresbysund",
+        "America/Sitka",
+        "America/St_Barthelemy",
+        "America/St_Johns",
+        "America/St_Kitts",
+        "America/St_Lucia",
+        "America/St_Thomas",
+        "America/St_Vincent",
+        "America/Swift_Current",
+        "America/Tegucigalpa",
+        "America/Thule",
+        "America/Tijuana",
+        "America/Toronto",
+        "America/Tortola",
+        "America/Vancouver",
+        "America/Whitehorse",
+        "America/Winnipeg",
+        "America/Yakutat",
+        "Antarctica/Casey",
+        "Antarctica/Davis",
+        "Antarctica/DumontDUrville",
+        "Antarctica/Macquarie",
+        "Antarctica/Mawson",
+        "Antarctica/McMurdo",
+        "Antarctica/Palmer",
+        "Antarctica/Rothera",
+        "Antarctica/Syowa",
+        "Antarctica/Troll",
+        "Antarctica/Vostok",
+        "Arctic/Longyearbyen",
+        "Asia/Aden",
+        "Asia/Almaty",
+        "Asia/Amman",
+        "Asia/Anadyr",
+        "Asia/Aqtau",
+        "Asia/Aqtobe",
+        "Asia/Ashgabat",
+        "Asia/Atyrau",
+        "Asia/Baghdad",
+        "Asia/Bahrain",
+        "Asia/Baku",
+        "Asia/Bangkok",
+        "Asia/Barnaul",
+        "Asia/Beirut",
+        "Asia/Bishkek",
+        "Asia/Brunei",
+        "Asia/Chita",
+        "Asia/Colombo",
+        "Asia/Damascus",
+        "Asia/Dhaka",
+        "Asia/Dili",
+        "Asia/Dubai",
+        "Asia/Dushanbe",
+        "Asia/Famagusta",
+        "Asia/Gaza",
+        "Asia/Hebron",
+        "Asia/Ho_Chi_Minh",
+        "Asia/Hong_Kong",
+        "Asia/Hovd",
+        "Asia/Irkutsk",
+        "Asia/Jakarta",
+        "Asia/Jayapura",
+        "Asia/Jerusalem",
+        "Asia/Kabul",
+        "Asia/Kamchatka",
+        "Asia/Karachi",
+        "Asia/Kathmandu",
+        "Asia/Khandyga",
+        "Asia/Kolkata",
+        "Asia/Krasnoyarsk",
+        "Asia/Kuala_Lumpur",
+        "Asia/Kuching",
+        "Asia/Kuwait",
+        "Asia/Macau",
+        "Asia/Magadan",
+        "Asia/Makassar",
+        "Asia/Manila",
+        "Asia/Muscat",
+        "Asia/Nicosia",
+        "Asia/Novokuznetsk",
+        "Asia/Novosibirsk",
+        "Asia/Omsk",
+        "Asia/Oral",
+        "Asia/Phnom_Penh",
+        "Asia/Pontianak",
+        "Asia/Pyongyang",
+        "Asia/Qatar",
+        "Asia/Qostanay",
+        "Asia/Qyzylorda",
+        "Asia/Riyadh",
+        "Asia/Sakhalin",
+        "Asia/Samarkand",
+        "Asia/Seoul",
+        "Asia/Shanghai",
+        "Asia/Singapore",
+        "Asia/Srednekolymsk",
+        "Asia/Taipei",
+        "Asia/Tashkent",
+        "Asia/Tbilisi",
+        "Asia/Tehran",
+        "Asia/Thimphu",
+        "Asia/Tokyo",
+        "Asia/Tomsk",
+        "Asia/Ulaanbaatar",
+        "Asia/Urumqi",
+        "Asia/Ust-Nera",
+        "Asia/Vientiane",
+        "Asia/Vladivostok",
+        "Asia/Yakutsk",
+        "Asia/Yangon",
+        "Asia/Yekaterinburg",
+        "Asia/Yerevan",
+        "Atlantic/Azores",
+        "Atlantic/Bermuda",
+        "Atlantic/Canary",
+        "Atlantic/Cape_Verde",
+        "Atlantic/Faroe",
+        "Atlantic/Madeira",
+        "Atlantic/Reykjavik",
+        "Atlantic/South_Georgia",
+        "Atlantic/St_Helena",
+        "Atlantic/Stanley",
+        "Australia/Adelaide",
+        "Australia/Brisbane",
+        "Australia/Broken_Hill",
+        "Australia/Darwin",
+        "Australia/Eucla",
+        "Australia/Hobart",
+        "Australia/Lindeman",
+        "Australia/Lord_Howe",
+        "Australia/Melbourne",
+        "Australia/Perth",
+        "Australia/Sydney",
+        "Europe/Amsterdam",
+        "Europe/Andorra",
+        "Europe/Astrakhan",
+        "Europe/Athens",
+        "Europe/Belgrade",
+        "Europe/Berlin",
+        "Europe/Bratislava",
+        "Europe/Brussels",
+        "Europe/Bucharest",
+        "Europe/Budapest",
+        "Europe/Busingen",
+        "Europe/Chisinau",
+        "Europe/Copenhagen",
+        "Europe/Dublin",
+        "Europe/Gibraltar",
+        "Europe/Guernsey",
+        "Europe/Helsinki",
+        "Europe/Isle_of_Man",
+        "Europe/Istanbul",
+        "Europe/Jersey",
+        "Europe/Kaliningrad",
+        "Europe/Kirov",
+        "Europe/Kyiv",
+        "Europe/Lisbon",
+        "Europe/Ljubljana",
+        "Europe/London",
+        "Europe/Luxembourg",
+        "Europe/Madrid",
+        "Europe/Malta",
+        "Europe/Mariehamn",
+        "Europe/Minsk",
+        "Europe/Monaco",
+        "Europe/Moscow",
+        "Europe/Oslo",
+        "Europe/Paris",
+        "Europe/Podgorica",
+        "Europe/Prague",
+        "Europe/Riga",
+        "Europe/Rome",
+        "Europe/Samara",
+        "Europe/San_Marino",
+        "Europe/Sarajevo",
+        "Europe/Saratov",
+        "Europe/Simferopol",
+        "Europe/Skopje",
+        "Europe/Sofia",
+        "Europe/Stockholm",
+        "Europe/Tallinn",
+        "Europe/Tirane",
+        "Europe/Ulyanovsk",
+        "Europe/Vaduz",
+        "Europe/Vatican",
+        "Europe/Vienna",
+        "Europe/Vilnius",
+        "Europe/Volgograd",
+        "Europe/Warsaw",
+        "Europe/Zagreb",
+        "Europe/Zurich",
+        "Indian/Antananarivo",
+        "Indian/Chagos",
+        "Indian/Christmas",
+        "Indian/Cocos",
+        "Indian/Comoro",
+        "Indian/Kerguelen",
+        "Indian/Mahe",
+        "Indian/Maldives",
+        "Indian/Mauritius",
+        "Indian/Mayotte",
+        "Indian/Reunion",
+        "Pacific/Apia",
+        "Pacific/Auckland",
+        "Pacific/Bougainville",
+        "Pacific/Chatham",
+        "Pacific/Chuuk",
+        "Pacific/Easter",
+        "Pacific/Efate",
+        "Pacific/Fakaofo",
+        "Pacific/Fiji",
+        "Pacific/Funafuti",
+        "Pacific/Galapagos",
+        "Pacific/Gambier",
+        "Pacific/Guadalcanal",
+        "Pacific/Guam",
+        "Pacific/Honolulu",
+        "Pacific/Kanton",
+        "Pacific/Kiritimati",
+        "Pacific/Kosrae",
+        "Pacific/Kwajalein",
+        "Pacific/Majuro",
+        "Pacific/Marquesas",
+        "Pacific/Midway",
+        "Pacific/Nauru",
+        "Pacific/Niue",
+        "Pacific/Norfolk",
+        "Pacific/Noumea",
+        "Pacific/Pago_Pago",
+        "Pacific/Palau",
+        "Pacific/Pitcairn",
+        "Pacific/Pohnpei",
+        "Pacific/Port_Moresby",
+        "Pacific/Rarotonga",
+        "Pacific/Saipan",
+        "Pacific/Tahiti",
+        "Pacific/Tarawa",
+        "Pacific/Tongatapu",
+        "Pacific/Wake",
+        "Pacific/Wallis"
       ]
     },
     "keyboard": {
       "description": "XKB keyboard layout, or layout(variant).",
       "type": "string",
-      "oneOf": [
-        {
-          "const": "al",
-          "title": "Albanian"
-        },
-        {
-          "const": "et",
-          "title": "Amharic"
-        },
-        {
-          "const": "am",
-          "title": "Armenian"
-        },
-        {
-          "const": "ara",
-          "title": "Arabic"
-        },
-        {
-          "const": "eg",
-          "title": "Arabic (Egypt)"
-        },
-        {
-          "const": "iq",
-          "title": "Arabic (Iraq)"
-        },
-        {
-          "const": "ma",
-          "title": "Arabic (Morocco)"
-        },
-        {
-          "const": "sy",
-          "title": "Arabic (Syria)"
-        },
-        {
-          "const": "az",
-          "title": "Azerbaijani"
-        },
-        {
-          "const": "ml",
-          "title": "Bambara"
-        },
-        {
-          "const": "bd",
-          "title": "Bangla"
-        },
-        {
-          "const": "by",
-          "title": "Belarusian"
-        },
-        {
-          "const": "be",
-          "title": "Belgian"
-        },
-        {
-          "const": "dz",
-          "title": "Berber (Algeria, Latin)"
-        },
-        {
-          "const": "ba",
-          "title": "Bosnian"
-        },
-        {
-          "const": "brai",
-          "title": "Braille"
-        },
-        {
-          "const": "bg",
-          "title": "Bulgarian"
-        },
-        {
-          "const": "mm",
-          "title": "Burmese"
-        },
-        {
-          "const": "cn",
-          "title": "Chinese"
-        },
-        {
-          "const": "hr",
-          "title": "Croatian"
-        },
-        {
-          "const": "cz",
-          "title": "Czech"
-        },
-        {
-          "const": "dk",
-          "title": "Danish"
-        },
-        {
-          "const": "af",
-          "title": "Dari"
-        },
-        {
-          "const": "mv",
-          "title": "Dhivehi"
-        },
-        {
-          "const": "nl",
-          "title": "Dutch"
-        },
-        {
-          "const": "bt",
-          "title": "Dzongkha"
-        },
-        {
-          "const": "au",
-          "title": "English (Australia)"
-        },
-        {
-          "const": "cm",
-          "title": "English (Cameroon)"
-        },
-        {
-          "const": "gh",
-          "title": "English (Ghana)"
-        },
-        {
-          "const": "nz",
-          "title": "English (New Zealand)"
-        },
-        {
-          "const": "ng",
-          "title": "English (Nigeria)"
-        },
-        {
-          "const": "za",
-          "title": "English (South Africa)"
-        },
-        {
-          "const": "gb",
-          "title": "English (UK)"
-        },
-        {
-          "const": "us",
-          "title": "English (US)"
-        },
-        {
-          "const": "epo",
-          "title": "Esperanto"
-        },
-        {
-          "const": "ee",
-          "title": "Estonian"
-        },
-        {
-          "const": "fo",
-          "title": "Faroese"
-        },
-        {
-          "const": "ph",
-          "title": "Filipino"
-        },
-        {
-          "const": "fi",
-          "title": "Finnish"
-        },
-        {
-          "const": "fr",
-          "title": "French"
-        },
-        {
-          "const": "ca",
-          "title": "French (Canada)"
-        },
-        {
-          "const": "cd",
-          "title": "French (Democratic Republic of the Congo)"
-        },
-        {
-          "const": "tg",
-          "title": "French (Togo)"
-        },
-        {
-          "const": "ge",
-          "title": "Georgian"
-        },
-        {
-          "const": "de",
-          "title": "German"
-        },
-        {
-          "const": "at",
-          "title": "German (Austria)"
-        },
-        {
-          "const": "ch",
-          "title": "German (Switzerland)"
-        },
-        {
-          "const": "gr",
-          "title": "Greek"
-        },
-        {
-          "const": "il",
-          "title": "Hebrew"
-        },
-        {
-          "const": "hu",
-          "title": "Hungarian"
-        },
-        {
-          "const": "is",
-          "title": "Icelandic"
-        },
-        {
-          "const": "in",
-          "title": "Indian"
-        },
-        {
-          "const": "id",
-          "title": "Indonesian (Latin)"
-        },
-        {
-          "const": "ie",
-          "title": "Irish"
-        },
-        {
-          "const": "it",
-          "title": "Italian"
-        },
-        {
-          "const": "jp",
-          "title": "Japanese"
-        },
-        {
-          "const": "kz",
-          "title": "Kazakh"
-        },
-        {
-          "const": "kh",
-          "title": "Khmer (Cambodia)"
-        },
-        {
-          "const": "kr",
-          "title": "Korean"
-        },
-        {
-          "const": "kg",
-          "title": "Kyrgyz"
-        },
-        {
-          "const": "la",
-          "title": "Lao"
-        },
-        {
-          "const": "lv",
-          "title": "Latvian"
-        },
-        {
-          "const": "lt",
-          "title": "Lithuanian"
-        },
-        {
-          "const": "mk",
-          "title": "Macedonian"
-        },
-        {
-          "const": "my",
-          "title": "Malay (Jawi, Arabic Keyboard)"
-        },
-        {
-          "const": "mt",
-          "title": "Maltese"
-        },
-        {
-          "const": "md",
-          "title": "Moldavian"
-        },
-        {
-          "const": "mn",
-          "title": "Mongolian"
-        },
-        {
-          "const": "me",
-          "title": "Montenegrin"
-        },
-        {
-          "const": "np",
-          "title": "Nepali"
-        },
-        {
-          "const": "gn",
-          "title": "N'Ko (AZERTY)"
-        },
-        {
-          "const": "no",
-          "title": "Norwegian"
-        },
-        {
-          "const": "ir",
-          "title": "Persian"
-        },
-        {
-          "const": "pl",
-          "title": "Polish"
-        },
-        {
-          "const": "pt",
-          "title": "Portuguese"
-        },
-        {
-          "const": "br",
-          "title": "Portuguese (Brazil)"
-        },
-        {
-          "const": "ro",
-          "title": "Romanian"
-        },
-        {
-          "const": "ru",
-          "title": "Russian"
-        },
-        {
-          "const": "rs",
-          "title": "Serbian"
-        },
-        {
-          "const": "lk",
-          "title": "Sinhala (phonetic)"
-        },
-        {
-          "const": "sk",
-          "title": "Slovak"
-        },
-        {
-          "const": "si",
-          "title": "Slovenian"
-        },
-        {
-          "const": "es",
-          "title": "Spanish"
-        },
-        {
-          "const": "latam",
-          "title": "Spanish (Latin American)"
-        },
-        {
-          "const": "ke",
-          "title": "Swahili (Kenya)"
-        },
-        {
-          "const": "tz",
-          "title": "Swahili (Tanzania)"
-        },
-        {
-          "const": "se",
-          "title": "Swedish"
-        },
-        {
-          "const": "tw",
-          "title": "Taiwanese"
-        },
-        {
-          "const": "tj",
-          "title": "Tajik"
-        },
-        {
-          "const": "th",
-          "title": "Thai"
-        },
-        {
-          "const": "bw",
-          "title": "Tswana"
-        },
-        {
-          "const": "tm",
-          "title": "Turkmen"
-        },
-        {
-          "const": "tr",
-          "title": "Turkish"
-        },
-        {
-          "const": "ua",
-          "title": "Ukrainian"
-        },
-        {
-          "const": "pk",
-          "title": "Urdu (Pakistan)"
-        },
-        {
-          "const": "uz",
-          "title": "Uzbek"
-        },
-        {
-          "const": "vn",
-          "title": "Vietnamese"
-        },
-        {
-          "const": "sn",
-          "title": "Wolof"
-        },
-        {
-          "const": "rs(latin)",
-          "title": "Serbian (Latin)"
-        },
-        {
-          "const": "ch(fr)",
-          "title": "French (Switzerland)"
-        },
-        {
-          "const": "us(intl)",
-          "title": "English (US, intl., with dead keys)"
-        },
-        {
-          "const": "us(dvorak)",
-          "title": "English (Dvorak)"
-        },
-        {
-          "const": "us(colemak)",
-          "title": "English (Colemak)"
-        }
+      "enum": [
+        "al",
+        "et",
+        "am",
+        "ara",
+        "eg",
+        "iq",
+        "ma",
+        "sy",
+        "az",
+        "ml",
+        "bd",
+        "by",
+        "be",
+        "dz",
+        "ba",
+        "brai",
+        "bg",
+        "mm",
+        "cn",
+        "hr",
+        "cz",
+        "dk",
+        "af",
+        "mv",
+        "nl",
+        "bt",
+        "au",
+        "cm",
+        "gh",
+        "nz",
+        "ng",
+        "za",
+        "gb",
+        "us",
+        "epo",
+        "ee",
+        "fo",
+        "ph",
+        "fi",
+        "fr",
+        "ca",
+        "cd",
+        "tg",
+        "ge",
+        "de",
+        "at",
+        "ch",
+        "gr",
+        "il",
+        "hu",
+        "is",
+        "in",
+        "id",
+        "ie",
+        "it",
+        "jp",
+        "kz",
+        "kh",
+        "kr",
+        "kg",
+        "la",
+        "lv",
+        "lt",
+        "mk",
+        "my",
+        "mt",
+        "md",
+        "mn",
+        "me",
+        "np",
+        "gn",
+        "no",
+        "ir",
+        "pl",
+        "pt",
+        "br",
+        "ro",
+        "ru",
+        "rs",
+        "lk",
+        "sk",
+        "si",
+        "es",
+        "latam",
+        "ke",
+        "tz",
+        "se",
+        "tw",
+        "tj",
+        "th",
+        "bw",
+        "tm",
+        "tr",
+        "ua",
+        "pk",
+        "uz",
+        "vn",
+        "sn",
+        "rs(latin)",
+        "ch(fr)",
+        "us(intl)",
+        "us(dvorak)",
+        "us(colemak)"
       ]
     },
     "locale": {
-      "description": "BCP 47 language tag.",
+      "description": "Language, as a BCP 47 language tag.",
       "type": "string",
-      "oneOf": [
-        {
-          "const": "en-US",
-          "title": "English (United States)"
-        },
-        {
-          "const": "en-GB",
-          "title": "English (United Kingdom)"
-        },
-        {
-          "const": "en-AU",
-          "title": "English (Australia)"
-        },
-        {
-          "const": "en-CA",
-          "title": "English (Canada)"
-        },
-        {
-          "const": "en-IE",
-          "title": "English (Ireland)"
-        },
-        {
-          "const": "en-IN",
-          "title": "English (India)"
-        },
-        {
-          "const": "en-NZ",
-          "title": "English (New Zealand)"
-        },
-        {
-          "const": "en-ZA",
-          "title": "English (South Africa)"
-        },
-        {
-          "const": "nb-NO",
-          "title": "Norwegian Bokmål"
-        },
-        {
-          "const": "nn-NO",
-          "title": "Norwegian Nynorsk"
-        },
-        {
-          "const": "sv-SE",
-          "title": "Swedish"
-        },
-        {
-          "const": "da-DK",
-          "title": "Danish"
-        },
-        {
-          "const": "fi-FI",
-          "title": "Finnish"
-        },
-        {
-          "const": "is-IS",
-          "title": "Icelandic"
-        },
-        {
-          "const": "de-DE",
-          "title": "German (Germany)"
-        },
-        {
-          "const": "de-AT",
-          "title": "German (Austria)"
-        },
-        {
-          "const": "de-CH",
-          "title": "German (Switzerland)"
-        },
-        {
-          "const": "fr-FR",
-          "title": "French (France)"
-        },
-        {
-          "const": "fr-BE",
-          "title": "French (Belgium)"
-        },
-        {
-          "const": "fr-CA",
-          "title": "French (Canada)"
-        },
-        {
-          "const": "fr-CH",
-          "title": "French (Switzerland)"
-        },
-        {
-          "const": "nl-NL",
-          "title": "Dutch (Netherlands)"
-        },
-        {
-          "const": "nl-BE",
-          "title": "Dutch (Belgium)"
-        },
-        {
-          "const": "es-ES",
-          "title": "Spanish (Spain)"
-        },
-        {
-          "const": "es-MX",
-          "title": "Spanish (Mexico)"
-        },
-        {
-          "const": "es-AR",
-          "title": "Spanish (Argentina)"
-        },
-        {
-          "const": "es-CO",
-          "title": "Spanish (Colombia)"
-        },
-        {
-          "const": "es-CL",
-          "title": "Spanish (Chile)"
-        },
-        {
-          "const": "ca-ES",
-          "title": "Catalan"
-        },
-        {
-          "const": "eu-ES",
-          "title": "Basque"
-        },
-        {
-          "const": "gl-ES",
-          "title": "Galician"
-        },
-        {
-          "const": "pt-PT",
-          "title": "Portuguese (Portugal)"
-        },
-        {
-          "const": "pt-BR",
-          "title": "Portuguese (Brazil)"
-        },
-        {
-          "const": "it-IT",
-          "title": "Italian"
-        },
-        {
-          "const": "pl-PL",
-          "title": "Polish"
-        },
-        {
-          "const": "cs-CZ",
-          "title": "Czech"
-        },
-        {
-          "const": "sk-SK",
-          "title": "Slovak"
-        },
-        {
-          "const": "sl-SI",
-          "title": "Slovenian"
-        },
-        {
-          "const": "hr-HR",
-          "title": "Croatian"
-        },
-        {
-          "const": "sr-RS",
-          "title": "Serbian"
-        },
-        {
-          "const": "bs-BA",
-          "title": "Bosnian"
-        },
-        {
-          "const": "hu-HU",
-          "title": "Hungarian"
-        },
-        {
-          "const": "ro-RO",
-          "title": "Romanian"
-        },
-        {
-          "const": "bg-BG",
-          "title": "Bulgarian"
-        },
-        {
-          "const": "el-GR",
-          "title": "Greek"
-        },
-        {
-          "const": "tr-TR",
-          "title": "Turkish"
-        },
-        {
-          "const": "et-EE",
-          "title": "Estonian"
-        },
-        {
-          "const": "lv-LV",
-          "title": "Latvian"
-        },
-        {
-          "const": "lt-LT",
-          "title": "Lithuanian"
-        },
-        {
-          "const": "uk-UA",
-          "title": "Ukrainian"
-        },
-        {
-          "const": "ru-RU",
-          "title": "Russian"
-        },
-        {
-          "const": "be-BY",
-          "title": "Belarusian"
-        },
-        {
-          "const": "ka-GE",
-          "title": "Georgian"
-        },
-        {
-          "const": "hy-AM",
-          "title": "Armenian"
-        },
-        {
-          "const": "he-IL",
-          "title": "Hebrew"
-        },
-        {
-          "const": "ar-EG",
-          "title": "Arabic (Egypt)"
-        },
-        {
-          "const": "ar-SA",
-          "title": "Arabic (Saudi Arabia)"
-        },
-        {
-          "const": "fa-IR",
-          "title": "Persian"
-        },
-        {
-          "const": "hi-IN",
-          "title": "Hindi"
-        },
-        {
-          "const": "bn-BD",
-          "title": "Bengali"
-        },
-        {
-          "const": "ur-PK",
-          "title": "Urdu"
-        },
-        {
-          "const": "ta-IN",
-          "title": "Tamil"
-        },
-        {
-          "const": "th-TH",
-          "title": "Thai"
-        },
-        {
-          "const": "vi-VN",
-          "title": "Vietnamese"
-        },
-        {
-          "const": "id-ID",
-          "title": "Indonesian"
-        },
-        {
-          "const": "ms-MY",
-          "title": "Malay"
-        },
-        {
-          "const": "fil-PH",
-          "title": "Filipino"
-        },
-        {
-          "const": "zh-CN",
-          "title": "Chinese (Simplified)"
-        },
-        {
-          "const": "zh-TW",
-          "title": "Chinese (Traditional)"
-        },
-        {
-          "const": "zh-HK",
-          "title": "Chinese (Hong Kong)"
-        },
-        {
-          "const": "ja-JP",
-          "title": "Japanese"
-        },
-        {
-          "const": "ko-KR",
-          "title": "Korean"
-        },
-        {
-          "const": "sw-KE",
-          "title": "Swahili"
-        },
-        {
-          "const": "af-ZA",
-          "title": "Afrikaans"
-        },
-        {
-          "const": "eo",
-          "title": "Esperanto"
-        }
+      "enum": [
+        "en-US",
+        "en-GB",
+        "en-AU",
+        "en-CA",
+        "en-IE",
+        "en-IN",
+        "en-NZ",
+        "en-ZA",
+        "nb-NO",
+        "nn-NO",
+        "sv-SE",
+        "da-DK",
+        "fi-FI",
+        "is-IS",
+        "de-DE",
+        "de-AT",
+        "de-CH",
+        "fr-FR",
+        "fr-BE",
+        "fr-CA",
+        "fr-CH",
+        "nl-NL",
+        "nl-BE",
+        "es-ES",
+        "es-MX",
+        "es-AR",
+        "es-CO",
+        "es-CL",
+        "ca-ES",
+        "eu-ES",
+        "gl-ES",
+        "pt-PT",
+        "pt-BR",
+        "it-IT",
+        "pl-PL",
+        "cs-CZ",
+        "sk-SK",
+        "sl-SI",
+        "hr-HR",
+        "sr-RS",
+        "bs-BA",
+        "hu-HU",
+        "ro-RO",
+        "bg-BG",
+        "el-GR",
+        "tr-TR",
+        "et-EE",
+        "lv-LV",
+        "lt-LT",
+        "uk-UA",
+        "ru-RU",
+        "be-BY",
+        "ka-GE",
+        "hy-AM",
+        "he-IL",
+        "ar-EG",
+        "ar-SA",
+        "fa-IR",
+        "hi-IN",
+        "bn-BD",
+        "ur-PK",
+        "ta-IN",
+        "th-TH",
+        "vi-VN",
+        "id-ID",
+        "ms-MY",
+        "fil-PH",
+        "zh-CN",
+        "zh-TW",
+        "zh-HK",
+        "ja-JP",
+        "ko-KR",
+        "sw-KE",
+        "af-ZA",
+        "eo"
       ]
     },
-    "layout": {
-      "description": "How to use the disk.",
+    "formats": {
+      "description": "Formats for dates, times, numbers and money, as a BCP 47 language tag. The same as locale when left out.",
       "type": "string",
-      "oneOf": [
-        {
-          "const": "whole-disk",
-          "title": "Use the whole disk"
-        },
-        {
-          "const": "whole-disk-with-swap",
-          "title": "Use the whole disk, with swap space"
-        },
-        {
-          "const": "free-space",
-          "title": "Install into free space next to other systems"
-        }
+      "enum": [
+        "en-US",
+        "en-GB",
+        "en-AU",
+        "en-CA",
+        "en-IE",
+        "en-IN",
+        "en-NZ",
+        "en-ZA",
+        "nb-NO",
+        "nn-NO",
+        "sv-SE",
+        "da-DK",
+        "fi-FI",
+        "is-IS",
+        "de-DE",
+        "de-AT",
+        "de-CH",
+        "fr-FR",
+        "fr-BE",
+        "fr-CA",
+        "fr-CH",
+        "nl-NL",
+        "nl-BE",
+        "es-ES",
+        "es-MX",
+        "es-AR",
+        "es-CO",
+        "es-CL",
+        "ca-ES",
+        "eu-ES",
+        "gl-ES",
+        "pt-PT",
+        "pt-BR",
+        "it-IT",
+        "pl-PL",
+        "cs-CZ",
+        "sk-SK",
+        "sl-SI",
+        "hr-HR",
+        "sr-RS",
+        "bs-BA",
+        "hu-HU",
+        "ro-RO",
+        "bg-BG",
+        "el-GR",
+        "tr-TR",
+        "et-EE",
+        "lv-LV",
+        "lt-LT",
+        "uk-UA",
+        "ru-RU",
+        "be-BY",
+        "ka-GE",
+        "hy-AM",
+        "he-IL",
+        "ar-EG",
+        "ar-SA",
+        "fa-IR",
+        "hi-IN",
+        "bn-BD",
+        "ur-PK",
+        "ta-IN",
+        "th-TH",
+        "vi-VN",
+        "id-ID",
+        "ms-MY",
+        "fil-PH",
+        "zh-CN",
+        "zh-TW",
+        "zh-HK",
+        "ja-JP",
+        "ko-KR",
+        "sw-KE",
+        "af-ZA",
+        "eo"
       ]
-    },
-    "filesystem": {
-      "description": "Filesystem for the installed system.",
-      "type": "string",
-      "oneOf": [
-        {
-          "const": "xfs",
-          "title": "XFS"
-        },
-        {
-          "const": "ext4"
-        },
-        {
-          "const": "btrfs",
-          "title": "Btrfs"
-        },
-        {
-          "const": "zfs",
-          "title": "ZFS"
-        },
-        {
-          "const": "ufs",
-          "title": "UFS"
-        },
-        {
-          "const": "bcachefs"
-        },
-        {
-          "const": "f2fs",
-          "title": "F2FS"
-        },
-        {
-          "const": "jfs",
-          "title": "JFS"
-        },
-        {
-          "const": "bfs",
-          "title": "Be File System"
-        },
-        {
-          "const": "ntfs",
-          "title": "NTFS"
-        },
-        {
-          "const": "refs",
-          "title": "ReFS"
-        },
-        {
-          "const": "apfs",
-          "title": "APFS"
-        }
-      ]
-    },
-    "software": {
-      "description": "Kinds of software to install. Each OS picks the programs that fit it best.",
-      "type": "array",
-      "uniqueItems": true,
-      "items": {
-        "description": "A kind of software.",
-        "type": "string",
-        "oneOf": [
-          {
-            "const": "web-browser",
-            "title": "Web browser"
-          },
-          {
-            "const": "email",
-            "title": "Email"
-          },
-          {
-            "const": "office",
-            "title": "Office suite: documents, spreadsheets and presentations"
-          },
-          {
-            "const": "pdf-reader",
-            "title": "PDF reader"
-          },
-          {
-            "const": "ebook-reader",
-            "title": "E-book reader"
-          },
-          {
-            "const": "text-editor",
-            "title": "Text editor"
-          },
-          {
-            "const": "development",
-            "title": "Development tools: compilers, debuggers and version control"
-          },
-          {
-            "const": "image-editor",
-            "title": "Image editor"
-          },
-          {
-            "const": "vector-drawing",
-            "title": "Vector graphics drawing"
-          },
-          {
-            "const": "painting",
-            "title": "Digital painting"
-          },
-          {
-            "const": "photos",
-            "title": "Photo management and editing"
-          },
-          {
-            "const": "3d-modelling",
-            "title": "3D modelling and animation"
-          },
-          {
-            "const": "cad",
-            "title": "CAD and technical drawing"
-          },
-          {
-            "const": "audio-editor",
-            "title": "Audio editor"
-          },
-          {
-            "const": "music-player",
-            "title": "Music player"
-          },
-          {
-            "const": "music-production",
-            "title": "Music production"
-          },
-          {
-            "const": "video-player",
-            "title": "Video player"
-          },
-          {
-            "const": "video-editor",
-            "title": "Video editor"
-          },
-          {
-            "const": "screen-recording",
-            "title": "Screen recording and streaming"
-          },
-          {
-            "const": "chat",
-            "title": "Chat and video calls"
-          },
-          {
-            "const": "game-development",
-            "title": "Game development"
-          },
-          {
-            "const": "games",
-            "title": "Games"
-          },
-          {
-            "const": "card-games",
-            "title": "Card games"
-          },
-          {
-            "const": "board-games",
-            "title": "Board games: chess, go and more"
-          },
-          {
-            "const": "puzzle-games",
-            "title": "Puzzle games, including falling blocks"
-          },
-          {
-            "const": "block-games",
-            "title": "Block building games"
-          },
-          {
-            "const": "strategy-games",
-            "title": "Strategy games"
-          },
-          {
-            "const": "arcade-games",
-            "title": "Arcade games"
-          },
-          {
-            "const": "emulators",
-            "title": "Emulators for retro games and computers"
-          },
-          {
-            "const": "windows-programs",
-            "title": "Running Windows programs"
-          },
-          {
-            "const": "virtual-machines",
-            "title": "Virtual machines"
-          },
-          {
-            "const": "containers",
-            "title": "Containers"
-          },
-          {
-            "const": "remote-desktop",
-            "title": "Remote desktop"
-          },
-          {
-            "const": "file-sharing",
-            "title": "File sharing"
-          },
-          {
-            "const": "archives",
-            "title": "Archive tools for zip, 7z and rar"
-          },
-          {
-            "const": "backup",
-            "title": "Backup"
-          },
-          {
-            "const": "password-manager",
-            "title": "Password manager"
-          },
-          {
-            "const": "printing",
-            "title": "Printing and scanning"
-          },
-          {
-            "const": "fonts",
-            "title": "Extra fonts"
-          },
-          {
-            "const": "accessibility",
-            "title": "Accessibility: screen reader and magnifier"
-          },
-          {
-            "const": "education",
-            "title": "Education"
-          },
-          {
-            "const": "science",
-            "title": "Science and mathematics"
-          },
-          {
-            "const": "terminal-games",
-            "title": "Terminal games: every game that runs in a terminal"
-          }
-        ]
-      }
-    },
-    "hostname": {
-      "description": "The name of the computer.",
-      "type": "string",
-      "pattern": "^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$"
     },
     "username": {
-      "description": "The name of the first user account.",
+      "description": "The preferred name of the first user account.",
       "type": "string",
       "pattern": "^[a-z_][a-z0-9_-]{0,31}$"
     },
-    "encrypt": {
-      "description": "Encrypt the disk.",
+    "development": {
+      "description": "Install development tools.",
       "type": "boolean"
     },
-    "wifi": {
-      "description": "Wi-Fi networks to connect to. Each network is a sentence of its own.",
-      "type": "array",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "security",
-          "ssid"
-        ],
-        "properties": {
-          "security": {
-            "description": "How the network is protected.",
-            "type": "string",
-            "oneOf": [
-              {
-                "const": "open",
-                "title": "Open network, no password"
-              },
-              {
-                "const": "wpa2",
-                "title": "WPA2 Personal"
-              },
-              {
-                "const": "wpa3",
-                "title": "WPA3 Personal"
-              }
-            ]
-          },
-          "ssid": {
-            "description": "The name of the network: 1 to 32 bytes of UTF-8.",
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 32
-          },
-          "password": {
-            "description": "The password: 8 to 63 printable ASCII characters, or 64 hex digits. Open networks have none.",
-            "type": "string",
-            "anyOf": [
-              {
-                "pattern": "^[ -~]{8,63}$"
-              },
-              {
-                "pattern": "^[0-9a-fA-F]{64}$"
-              }
-            ]
-          },
-          "hidden": {
-            "description": "The network does not announce its name.",
-            "type": "boolean"
-          }
+    "browser": {
+      "description": "The preferred web browser.",
+      "type": "string",
+      "enum": [
+        "firefox",
+        "chromium"
+      ]
+    },
+    "os": {
+      "description": "Settings for one operating system. Other systems ignore them.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "description": "The operating system.",
+          "type": "string",
+          "enum": [
+            "tinyhat"
+          ]
         },
-        "if": {
-          "properties": {
-            "security": {
-              "const": "open"
+        "flags": {
+          "description": "Settings that are on. The ones that are left out are off.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "name": {
+                "const": "tinyhat"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "flags": {
+                "items": {
+                  "enum": [
+                    "freedos",
+                    "orbiton",
+                    "fish"
+                  ]
+                }
+              }
             }
           }
-        },
-        "then": {
-          "not": {
-            "required": [
-              "password"
-            ]
-          }
-        },
-        "else": {
-          "required": [
-            "password"
-          ]
         }
-      }
+      ]
     }
   }
 }

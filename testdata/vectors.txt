@@ -1,0 +1,176 @@
+# ICODE test vectors. Records are separated by empty lines. json: settings to encode, code: the code,
+# decoded: the JSON the code decodes to (json when left out), status and error: the expected failure,
+# warning: an expected warning. JSON is written without spaces, in the order icode2json uses.
+
+json {"icode":1,"timezone":"Europe/Oslo","keyboard":"no","locale":"nb-NO","formats":"nb-NO"}
+code Seventeen shiny magenta tiaras paint in the hotel with three clumsy foxes.
+
+json {"icode":1,"timezone":"Europe/Oslo","keyboard":"no","locale":"nb-NO"}
+code Seventeen shiny magenta tiaras paint in the hotel with three clumsy foxes.
+decoded {"icode":1,"timezone":"Europe/Oslo","keyboard":"no","locale":"nb-NO","formats":"nb-NO"}
+
+json {"icode":1,"timezone":"UTC"}
+code Five sturdy turquoise sombreros hula in the cottage.
+
+json {"icode":1}
+code Two noisy cyan nightcaps climb in the supermarket.
+
+json {"icode":1,"timezone":"America/New_York","keyboard":"us","locale":"en-US","formats":"en-US","browser":"firefox"}
+code Three frosty lime porkpies dream in the spaceship with thirteen grinning rhinos, and two lucky crimson fedoras clap.
+
+json {"icode":1,"timezone":"Europe/Oslo","keyboard":"no","locale":"en-US","formats":"nb-NO","username":"alexander","development":true,"browser":"firefox","os":{"name":"tinyhat","flags":["freedos","orbiton","fish"]}}
+code Two grumpy gray panamas relax in the bathtub with fifteen bossy woodpeckers, and eight cheerful indigo nightcaps camp in the dungeon with eight toothy puffins, and seven quirky lime trilbies chuckle in the orchard with twelve hasty crocodiles, and fifteen merry teal toques bake.
+
+json {"icode":1,"timezone":"Asia/Tokyo","keyboard":"jp","locale":"ja-JP","formats":"ja-JP","username":"yuki","os":{"name":"tinyhat"}}
+code Fourteen swift blue bandanas sparkle in the observatory with seven clumsy whales, and four quiet gray homburgs lounge in the glacier with eight sloppy otters.
+
+json {"icode":1,"timezone":"Europe/Belgrade","keyboard":"rs(latin)","locale":"sr-RS","formats":"sr-RS","development":true,"os":{"name":"tinyhat","flags":["fish"]}}
+code Fifteen nimble maroon deerstalkers wade in the glacier with fifteen tipsy camels, and seventeen happy lime busbies race in the hotel.
+
+json {"icode":1,"formats":"de-DE"}
+code Ten dizzy olive porkpies draw in the cottage with five jealous armadillos.
+
+json {"icode":1,"username":"_build-bot_9"}
+code Six zany brown hardhats code in the ocean with fourteen hyper kittens, and nine fierce amber fezzes lounge in the jungle with fifteen gigantic toads, and two sparkly indigo porkpies fiddle.
+
+json {"icode":1,"username":"abcdefghijklmnopqrstuvwxyz012345","browser":"chromium"}
+code Six tiny green helmets fiddle in the submarine with sixteen prickly sharks, and five calm ivory deerstalkers golf in the village with seven toothy ants, and four cozy lavender tiaras prance in the kitchen with two gigantic gorillas, and four merry coral sombreros surf in the gallery with twelve spunky beetles, and eleven sturdy orange nightcaps frolic in the rocket with sixteen pudgy penguins.
+
+json {"icode":1,"development":false,"os":{"name":"tinyhat","flags":[]}}
+code Twelve sparkly turquoise balaclavas glow in the swamp with five perky chameleons.
+decoded {"icode":1,"os":{"name":"tinyhat"}}
+
+json {"timezone":"Mars/Base"}
+error “Mars/Base” is not a known timezone.
+
+json {"username":"Root"}
+error The user name must be 1 to 32 lowercase letters, digits, dashes and underscores, starting with a letter or underscore.
+
+json {"username":"-x"}
+error The user name must be 1 to 32 lowercase letters, digits, dashes and underscores, starting with a letter or underscore.
+
+json {"username":"abcdefghijklmnopqrstuvwxyz0123456"}
+error The user name is too long.
+
+json {"username":"a\nb"}
+error The user name must be 1 to 32 lowercase letters, digits, dashes and underscores, starting with a letter or underscore.
+
+json {"username":"a\u0000b"}
+error The JSON has a zero character inside a string.
+
+json {"os":{"name":"tinyhat","flags":["fish","fish"]}}
+error “fish” is listed twice.
+
+json {"os":{"name":"tinyhat","flags":["windows"]}}
+error “windows” is not a known setting for tinyhat.
+
+json {"os":{"name":"haiku"}}
+error “haiku” is not a known operating system.
+
+json {"os":{"flags":["fish"]}}
+error “os” needs a “name”.
+
+json {"icode":2}
+error Only icode version 1 is supported.
+
+json {"timezone":"UTC","timezone":"UTC"}
+error “timezone” is listed twice.
+
+json {"wifi":[]}
+error “wifi” is not a known setting.
+
+json {"development":1}
+error “development” must be true or false.
+
+json {"timezone":"UTC"} {}
+error The JSON has more after the settings.
+
+json []
+error The JSON must be an object.
+
+code Eleven swift pink fezzes wiggle in the sandbox with six squeaky hedgehogs, and eleven wobbly yellow caps golf.
+status 1
+error The user name in the code is not valid.
+
+code Twelve jolly lavender trilbies sulk in the bathtub with twelve prickly dinosaurs, and six rusty yellow balaclavas chat.
+status 1
+error The user name in the code is not valid.
+
+code Thirteen glowing green fedoras stomp in the vineyard with eleven naughty flamingos, and ten noisy pink helmets stroll.
+status 1
+error A text in the code has a zero byte.
+
+code Fifteen daring black partyhats pout in the cottage with ten smelly geckos, and twelve noisy cyan busbies invent in the marsh with twelve spotted moose, and eight rusty pink toques gargle in the plaza with five toothy penguins, and seven grand bronze tricorns explore in the vineyard with twelve grinning ladybugs, and fifteen quirky crimson busbies dive in the garden with eleven soggy koalas.
+status 1
+error A text in the code is too long.
+
+code Nine glowing copper sombreros snore in the bay with thirteen smelly roosters, and thirteen gentle crimson bonnets stomp.
+status 1
+error A setting in the code has the wrong type.
+
+code Ten wild brown crowns invent in the island with nine mellow hawks, and four lucky orange deerstalkers drift.
+status 1
+error A field in the code is out of order.
+
+code Eleven fancy yellow nightcaps chat in the lagoon with four hyper worms.
+status 1
+error A setting in the code has the wrong type.
+
+code Fifteen humble lime cloches blink in the aquarium.
+status 1
+error The code has extra data at the end.
+
+code Five sturdy turquoise sombreros hula in the cottage. Five sturdy turquoise sombreros hula in the cottage.
+status 1
+error There are two sentences with settings. Use only one of them.
+
+code 
+status 2
+error Type the sentence about hats.
+
+code six swift
+status 2
+error 2 words so far.
+
+code six swift copper tiaras feast in the dessert
+status 1
+error “dessert” does not fit here. Word 6 is a place, like “attic”.
+
+code hello world.
+status 1
+error “hello” does not fit here. Word 1 is a number, like “five”.
+
+code Sixteen sturdy green partyhats relax in the orchard with two perky toucans, and three fierce turquoise nightcaps compile in the tower with thirteen cranky bison, and seven jumpy navy bowlers cook in the cupboard with two drowsy toads, and nine cheerful lime trilbies wink in the river with ten striped crows, and fifteen dapper olive helmets splash in the park with sixteen nosy starfish, and eleven cozy teal partyhats code.
+decoded {"icode":1,"timezone":"Indian/Cocos","os":{"name":"tinyhat","flags":["freedos","orbiton","fish"]}}
+warning The locale for formats is newer than this decoder (number 900) and was left out.
+warning The web browser is newer than this decoder (number 77) and was left out.
+warning Some of the settings for tinyhat are newer than this decoder and were left out.
+warning Setting number 40 is newer than this decoder and was left out.
+warning Setting number 41 is newer than this decoder and was left out.
+warning Setting number 42 is newer than this decoder and was left out.
+warning Setting number 43 is newer than this decoder and was left out.
+
+code Twelve wobbly crimson sunhats dive in the teapot with five dreamy butterflies, and seven frosty brown sombreros golf.
+decoded {"icode":1,"timezone":"UTC"}
+warning The operating system is newer than this decoder (number 9) and was left out.
+
+code Ten plucky purple balaclavas draw in the jungle with three rowdy storks, and four happy maroon cloches shimmy in the subway with fifteen spotted starfish, and fifteen giant orange deerstalkers scurry in the orchard with ten jittery ants, and five shiny lime balaclavas sneeze in the greenhouse with five cranky crickets, and ten curious orange bandanas compile. Five sturdy turquoise sombreros hula in the cottage.
+decoded {"icode":1,"timezone":"UTC"}
+warning One sentence is a kind of setting that is newer than this decoder (kind 9) and was left out.
+
+code sixteen elegant indigo bicorns play garden ten clumsy dragons eight tiny maroon bowlers build tram four playful platypuses fourteen sturdy navy berets boogie igloo fifteen zesty crocodiles eleven jolly violet helmets write lagoon thirteen muddy zebras eleven polite purple helmets gargle lighthouse two pudgy chickens ten swift red busbies meditate snow sixteen soggy koalas twelve noisy red bowlers strum supermarket seventeen scruffy robins six polite gray porkpies fiddle sandbox four squeaky moles eight tiny white toques rest wind four gigantic bats seventeen swift violet bicorns chuckle marsh five wiry badgers fifteen tidy bronze fedoras shimmy forest five tipsy kangaroos seventeen sleepy lime stetsons scurry tundra thirteen cuddly crocodiles eight cozy blue sombreros waltz sandbox fifteen nervous ferrets fifteen calm olive fezzes feast meadow sixteen pudgy tadpoles two spiffy indigo bicorns camp island nine picky narwhals nine mighty maroon bandanas saunter beach six zesty swans twelve thrifty cyan crowns jog palace eleven cranky storks fifteen snappy indigo sombreros roam cinema twelve wiry ants two witty orange crowns sketch school nine goofy moths twelve friendly pink beanies tango planetarium two thirsty sharks ten wobbly yellow berets whistle station sixteen jittery porcupines ten merry violet boaters yodel sunshine nine goofy mice eight nimble coral stetsons tango rocket eleven chatty lemurs fourteen spooky ivory cloches yawn snow fifteen chubby monkeys seven cheerful orange bicorns smile rooftop nine mellow squirrels seven grand beige bonnets jog rainforest fourteen hungry geckos four quirky crimson tophats spin rooftop five weepy parrots seven dapper black porkpies debug cellar thirteen sneaky tigers ten proud coral homburgs feast lagoon thirteen grouchy iguanas four sunny white bowlers juggle jungle thirteen naughty seagulls nine friendly magenta kepis invent prairie fifteen speckled horses twelve dapper turquoise boaters play subway nine bashful eagles two calm turquoise cloches build factory five picky puffins five proud red trilbies smile rain eleven cranky ants eleven busy indigo porkpies chuckle arcade nine bossy jellyfish seven shy gray fezzes sparkle beach twelve bored otters eight fierce indigo hardhats bake studio seventeen nosy donkeys six curious yellow toques bicker school seventeen bored salamanders eleven gentle gray bicorns splash elevator ten nervous herons seven shy maroon balaclavas golf studio thirteen sloppy pandas seven spiffy lavender porkpies drift volcano thirteen sneaky cats two fancy beige caps mosey plaza fourteen bored eagles eight zany olive kepis paint studio three feisty shrimps eleven happy coral tiaras party cliff seventeen bored chameleons six wild brown sunhats nap rainforest thirteen muddy parrots nine quirky blue porkpies gossip teapot nine chubby geckos ten fierce violet helmets skate zoo sixteen hyper monkeys fifteen shy gray tophats race hotel fourteen prickly unicorns four curious blue cloches compile orchard eleven hasty geese seven spooky white toques ponder cave three wiry peacocks fifteen shy turquoise fedoras wink aquarium fourteen spotted snails four shy crimson kepis sparkle glacier seven zesty wolves eight mighty navy panamas tumble cabin eight frisky lobsters seventeen silly blue beanies whistle swamp five moody goldfish two polite magenta crowns bowl lagoon eleven toothy moles fourteen quirky yellow porkpies doodle park four bossy alligators
+status 2
+error The words do not match. Check the spelling and the order, or keep typing.
+
+code sixteen elegant indigo bicorns play garden ten clumsy dragons eight tiny maroon bowlers build tram four playful platypuses fourteen sturdy navy berets boogie igloo fifteen zesty crocodiles eleven jolly violet helmets write lagoon thirteen muddy zebras eleven polite purple helmets gargle lighthouse two pudgy chickens ten swift red busbies meditate snow sixteen soggy koalas twelve noisy red bowlers strum supermarket seventeen scruffy robins six polite gray porkpies fiddle sandbox four squeaky moles eight tiny white toques rest wind four gigantic bats seventeen swift violet bicorns chuckle marsh five wiry badgers fifteen tidy bronze fedoras shimmy forest five tipsy kangaroos seventeen sleepy lime stetsons scurry tundra thirteen cuddly crocodiles eight cozy blue sombreros waltz sandbox fifteen nervous ferrets fifteen calm olive fezzes feast meadow sixteen pudgy tadpoles two spiffy indigo bicorns camp island nine picky narwhals nine mighty maroon bandanas saunter beach six zesty swans twelve thrifty cyan crowns jog palace eleven cranky storks fifteen snappy indigo sombreros roam cinema twelve wiry ants two witty orange crowns sketch school nine goofy moths twelve friendly pink beanies tango planetarium two thirsty sharks ten wobbly yellow berets whistle station sixteen jittery porcupines ten merry violet boaters yodel sunshine nine goofy mice eight nimble coral stetsons tango rocket eleven chatty lemurs fourteen spooky ivory cloches yawn snow fifteen chubby monkeys seven cheerful orange bicorns smile rooftop nine mellow squirrels seven grand beige bonnets jog rainforest fourteen hungry geckos four quirky crimson tophats spin rooftop five weepy parrots seven dapper black porkpies debug cellar thirteen sneaky tigers ten proud coral homburgs feast lagoon thirteen grouchy iguanas four sunny white bowlers juggle jungle thirteen naughty seagulls nine friendly magenta kepis invent prairie fifteen speckled horses twelve dapper turquoise boaters play subway nine bashful eagles two calm turquoise cloches build factory five picky puffins five proud red trilbies smile rain eleven cranky ants eleven busy indigo porkpies chuckle arcade nine bossy jellyfish seven shy gray fezzes sparkle beach twelve bored otters eight fierce indigo hardhats bake studio seventeen nosy donkeys six curious yellow toques bicker school seventeen bored salamanders eleven gentle gray bicorns splash elevator ten nervous herons seven shy maroon balaclavas golf studio thirteen sloppy pandas seven spiffy lavender porkpies drift volcano thirteen sneaky cats two fancy beige caps mosey plaza fourteen bored eagles eight zany olive kepis paint studio three feisty shrimps eleven happy coral tiaras party cliff seventeen bored chameleons six wild brown sunhats nap rainforest thirteen muddy parrots nine quirky blue porkpies gossip teapot nine chubby geckos ten fierce violet helmets skate zoo sixteen hyper monkeys fifteen shy gray tophats race hotel fourteen prickly unicorns four curious blue cloches compile orchard eleven hasty geese seven spooky white toques ponder cave three wiry peacocks fifteen shy turquoise fedoras wink aquarium fourteen spotted snails four shy crimson kepis sparkle glacier seven zesty wolves eight mighty navy panamas tumble cabin eight frisky lobsters seventeen silly blue beanies whistle swamp five moody goldfish two polite magenta crowns bowl lagoon eleven toothy moles fourteen quirky yellow porkpies doodle park four bossy alligators sixteen cheerful green deerstalkers doodle hotel fifteen gigantic
+status 2
+error 512 words so far.
+
+code sixteen elegant indigo bicorns play garden ten clumsy dragons eight tiny maroon bowlers build tram four playful platypuses fourteen sturdy navy berets boogie igloo fifteen zesty crocodiles eleven jolly violet helmets write lagoon thirteen muddy zebras eleven polite purple helmets gargle lighthouse two pudgy chickens ten swift red busbies meditate snow sixteen soggy koalas twelve noisy red bowlers strum supermarket seventeen scruffy robins six polite gray porkpies fiddle sandbox four squeaky moles eight tiny white toques rest wind four gigantic bats seventeen swift violet bicorns chuckle marsh five wiry badgers fifteen tidy bronze fedoras shimmy forest five tipsy kangaroos seventeen sleepy lime stetsons scurry tundra thirteen cuddly crocodiles eight cozy blue sombreros waltz sandbox fifteen nervous ferrets fifteen calm olive fezzes feast meadow sixteen pudgy tadpoles two spiffy indigo bicorns camp island nine picky narwhals nine mighty maroon bandanas saunter beach six zesty swans twelve thrifty cyan crowns jog palace eleven cranky storks fifteen snappy indigo sombreros roam cinema twelve wiry ants two witty orange crowns sketch school nine goofy moths twelve friendly pink beanies tango planetarium two thirsty sharks ten wobbly yellow berets whistle station sixteen jittery porcupines ten merry violet boaters yodel sunshine nine goofy mice eight nimble coral stetsons tango rocket eleven chatty lemurs fourteen spooky ivory cloches yawn snow fifteen chubby monkeys seven cheerful orange bicorns smile rooftop nine mellow squirrels seven grand beige bonnets jog rainforest fourteen hungry geckos four quirky crimson tophats spin rooftop five weepy parrots seven dapper black porkpies debug cellar thirteen sneaky tigers ten proud coral homburgs feast lagoon thirteen grouchy iguanas four sunny white bowlers juggle jungle thirteen naughty seagulls nine friendly magenta kepis invent prairie fifteen speckled horses twelve dapper turquoise boaters play subway nine bashful eagles two calm turquoise cloches build factory five picky puffins five proud red trilbies smile rain eleven cranky ants eleven busy indigo porkpies chuckle arcade nine bossy jellyfish seven shy gray fezzes sparkle beach twelve bored otters eight fierce indigo hardhats bake studio seventeen nosy donkeys six curious yellow toques bicker school seventeen bored salamanders eleven gentle gray bicorns splash elevator ten nervous herons seven shy maroon balaclavas golf studio thirteen sloppy pandas seven spiffy lavender porkpies drift volcano thirteen sneaky cats two fancy beige caps mosey plaza fourteen bored eagles eight zany olive kepis paint studio three feisty shrimps eleven happy coral tiaras party cliff seventeen bored chameleons six wild brown sunhats nap rainforest thirteen muddy parrots nine quirky blue porkpies gossip teapot nine chubby geckos ten fierce violet helmets skate zoo sixteen hyper monkeys fifteen shy gray tophats race hotel fourteen prickly unicorns four curious blue cloches compile orchard eleven hasty geese seven spooky white toques ponder cave three wiry peacocks fifteen shy turquoise fedoras wink aquarium fourteen spotted snails four shy crimson kepis sparkle glacier seven zesty wolves eight mighty navy panamas tumble cabin eight frisky lobsters seventeen silly blue beanies whistle swamp five moody goldfish two polite magenta crowns bowl lagoon eleven toothy moles fourteen quirky yellow porkpies doodle park four bossy alligators sixteen cheerful green deerstalkers doodle hotel fifteen gigantic dragonflies
+status 1
+error The code is too long.
+
+code five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage five sturdy turquoise sombreros hula cottage dessert
+status 1
+error “dessert” does not fit here. Word 1 is a number, like “five”.
+
