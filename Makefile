@@ -11,6 +11,8 @@ test:
 
 install: all
 	install -Dm755 -t $(DESTDIR)$(PREFIX)/bin icode2json json2icode
+	install -Dm644 -t $(DESTDIR)$(PREFIX)/include icode.h icode_data.h
+	install -Dm644 -t $(DESTDIR)$(PREFIX)/share/icode icode.schema.json
 
 clean:
 	rm -f icode2json json2icode

@@ -1,0 +1,3 @@
+freedos	FreeDOS in the boot menu
+orbiton	Orbiton in the boot menu
+fish	Fish in the boot menu

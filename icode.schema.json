@@ -2242,6 +2242,10 @@
           {
             "const": "science",
             "title": "Science and mathematics"
+          },
+          {
+            "const": "terminal-games",
+            "title": "Terminal games: every game that runs in a terminal"
           }
         ]
       }

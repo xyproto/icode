@@ -40,7 +40,7 @@ Each Wi-Fi network gets a sentence of its own, so the settings can be shared wit
 
 Then the user can remember their sentences once, or write them down, and use them forever.
 
-This project comes with a decoder and an encoder reference application, written in Go.
+This project comes with a decoder and an encoder reference application, written in Go, and a C library for installers.
 
 The license is CC0 so that absolutely everyone can use it, with no need to give credits.
 
@@ -58,6 +58,27 @@ icode2json --list software
 
 Installers can run the two tools, or use the Go package `github.com/xyproto/icode` directly.
 
+## Using the C library
+
+`icode.h` is a C99 library in one header, with its data in `icode_data.h`. It has no dependencies beyond the C library, never allocates memory, and also builds as C++. Define `ICODE_IMPLEMENTATION` in one source file before including it:
+
+```c
+#define ICODE_IMPLEMENTATION
+#include "icode.h"
+
+icode_settings s;
+char msg[256];
+int rc = icode_decode("Seventeen shiny magenta tiaras paint in the hotel with three clumsy foxes.", &s, msg, sizeof msg);
+if (rc == ICODE_OK)
+	printf("%s %s %s\n", s.timezone, s.keyboard, s.locale);
+```
+
+* `icode_decode` returns `ICODE_OK`, `ICODE_WRONG` when a word does not fit, or `ICODE_INCOMPLETE` while the code is being typed. `msg` gets the reason, or warnings about settings that are newer than the library. Settings that are not set are `NULL` or empty.
+* `icode_encode` writes the sentences to a buffer, one per line.
+* `icode_registry("software", &entries)` gives the codes and English names of a registry.
+
+`go test` checks the C library against the Go package, and `ICODE_UPDATE=1 go test` remakes `icode_data.h` and `icode.schema.json` after a registry has changed.
+
 ## Typing a code
 
 Installers should accept codes the way people type them:
@@ -72,7 +93,7 @@ When a word does not fit, say which word it is and what kind of word belongs the
 
 ## Settings
 
-`icode.schema.json` is the JSON Schema for the settings. It is made from the registries, and `go test` checks that it is up to date.
+`icode.schema.json` is the JSON Schema for the settings. It is made from the registries.
 
 Every setting is optional. A setting that is left out means “ask the user, or use the default of this installer”. Installers use the settings they support, and should tell the user about the ones they cannot use.
 
